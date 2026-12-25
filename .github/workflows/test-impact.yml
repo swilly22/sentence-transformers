@@ -68,7 +68,8 @@ jobs:
           uv pip install model2vec --system
 
       - name: Record test coverage
-        uses: FalkorDB/auryn-test-impact@633e0ab147922af0d9d6790ba70dddad46fb0271  # v1.10.0
+        uses: FalkorDB/auryn-test-impact@a0f37fbd67ea97aae5ff4a347f7bccd04b30a547  # v1.11.0
         with:
-          auryn-version: 1.9.6
+          auryn-version: 1.9.8
           runners: pytest
+          graph: st-198  # FORK ONLY: fresh graph for 1.9.8

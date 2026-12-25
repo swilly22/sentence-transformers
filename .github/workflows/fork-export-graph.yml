@@ -1,5 +1,9 @@
 name: FORK ONLY export graph
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      prefix:
+        default: auryn-graph-3-
 permissions:
   contents: read
 jobs:
@@ -10,7 +14,7 @@ jobs:
         with:
           path: ${{ runner.temp }}/auryn-graph
           key: none
-          restore-keys: auryn-graph-3-
+          restore-keys: ${{ inputs.prefix }}
       - run: ls -la "$RUNNER_TEMP/auryn-graph"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
