@@ -11,11 +11,14 @@ on:
       omp:
         description: OMP_NUM_THREADS (empty = unset)
         default: ""
+      envs:
+        description: extra env, space-separated K=V
+        default: ""
       hfcache:
         description: cache the HF hub dir
         type: boolean
         default: false
-run-name: bench ${{ inputs.label }} ${{ inputs.args }}
+run-name: bench ${{ inputs.label }} ${{ inputs.args }} ${{ inputs.envs }}
 env:
   TRANSFORMERS_IS_CI: 1
   HF_HUB_DISABLE_PROGRESS_BARS: 1  # The Transformers v5 weight loading progress bars heavily expand the logs
@@ -93,7 +96,9 @@ jobs:
       - name: Run unit tests
         env:
           OMPX: ${{ inputs.omp }}
+          ENVS: ${{ inputs.envs }}
         shell: bash
         run: |
           if [ -n "$OMPX" ]; then export OMP_NUM_THREADS=$OMPX; fi
+          for kv in $ENVS; do export "$kv"; done
           python -m pytest --durations 20 -sv tests/ ${{ inputs.args }}
