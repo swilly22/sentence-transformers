@@ -1,0 +1,39 @@
+name: FORK ONLY flake loop
+on:
+  workflow_dispatch:
+    inputs:
+      fix:
+        type: boolean
+        default: false
+      count:
+        default: "25"
+run-name: flake fix=${{ inputs.fix }} x${{ inputs.count }}
+env:
+  TRANSFORMERS_IS_CI: 1
+  HF_HUB_DISABLE_PROGRESS_BARS: 1
+permissions:
+  contents: read
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - name: Apply the barrier fix
+        if: inputs.fix
+        run: |
+          python3 .github/fork/apply_barrier.py
+          git diff
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          enable-cache: false
+      - name: Install dependencies
+        run: |
+          echo "pyctcdecode" > "$RUNNER_TEMP/excludes.txt"
+          uv pip install '.[train,merge]' --group test --excludes "$RUNNER_TEMP/excludes.txt" --system
+          uv pip install pytest-repeat pytest-timeout --system
+      - name: Loop
+        run: python -m pytest -n 4 -q -p no:cacheprovider --timeout 600 tests/sentence_transformer/test_trainer.py -k synchronizes_model --count ${{ inputs.count }} -rf || true
