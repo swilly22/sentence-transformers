@@ -141,7 +141,10 @@ jobs:
             echo "Test impact: no test runs the changed code"
           elif [ "$RUN_ALL" = false ] && [ -s "$TIA_TESTS_FILE" ]; then
             echo "Test impact: running the $(wc -l < "$TIA_TESTS_FILE") tests the change can reach"
-            python -m pytest --durations 20 -sv "@$TIA_TESTS_FILE"
+            # their files, keeping only the listed tests (see .github/scripts/select_tests.py);
+            # exit code 5: all of them deselected or skipped in this environment
+            cut -d: -f1 "$TIA_TESTS_FILE" | sort -u > "$RUNNER_TEMP/test-files.txt"
+            PYTHONPATH=.github/scripts python -m pytest --durations 20 -sv -p select_tests --tests-from "$TIA_TESTS_FILE" "@$RUNNER_TEMP/test-files.txt" || [ $? -eq 5 ]
           else
             python -m pytest --durations 20 -sv tests/
           fi
