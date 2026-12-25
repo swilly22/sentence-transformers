@@ -407,9 +407,9 @@ def to_scipy_coo(x: Tensor) -> coo_matrix:
         Floating-point values with fewer than 32 bits are promoted to float32.
     """
     x = x.coalesce()
-    indices = x.indices().cpu().numpy()
+    rows, cols = x.indices().cpu().numpy()
     values = _convert_to_float_tensor(x.values().cpu()).numpy()
-    return coo_matrix((values, (indices[0], indices[1])), shape=x.shape)
+    return coo_matrix((values, (rows, cols)), shape=x.shape)
 
 
 def compute_count_vector(embeddings: torch.Tensor) -> torch.Tensor:
