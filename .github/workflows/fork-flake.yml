@@ -7,7 +7,9 @@ on:
         default: false
       count:
         default: "25"
-run-name: flake fix=${{ inputs.fix }} x${{ inputs.count }}
+      target:
+        default: "tests/sentence_transformer/test_trainer.py -k synchronizes_model"
+run-name: flake fix=${{ inputs.fix }} x${{ inputs.count }} ${{ inputs.target }}
 env:
   TRANSFORMERS_IS_CI: 1
   HF_HUB_DISABLE_PROGRESS_BARS: 1
@@ -36,4 +38,4 @@ jobs:
           uv pip install '.[train,merge]' --group test --excludes "$RUNNER_TEMP/excludes.txt" --system
           uv pip install pytest-repeat pytest-timeout --system
       - name: Loop
-        run: python -m pytest -n 4 -q -p no:cacheprovider --timeout 600 tests/sentence_transformer/test_trainer.py -k synchronizes_model --count ${{ inputs.count }} -rf || true
+        run: python -m pytest -n 4 -q -p no:cacheprovider --timeout 600 ${{ inputs.target }} --count ${{ inputs.count }} -rf || true
