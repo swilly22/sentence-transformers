@@ -1,0 +1,496 @@
+{
+  "tests": {
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_output_normalization_includes_protected_tokens": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_config_compatibility": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_without_merging": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_zero_centroid": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_batched_normalization_without_pooling": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_pooling_encode_and_saved_pipeline": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_reference_pooling_computes_distances_on_cpu": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_list_input_returns_list": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_3d_input_returns_3d": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function",
+      "covers _unbind_padded"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_3d_input_left_padding_round_trip": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function",
+      "covers _unbind_padded"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_empty_list_input": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_task_outside_tasks_returns_input_unchanged": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_bad_input_type_raises": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pool_matches_scipy_clustering": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_reference_batches_match_scipy_values_and_gradients": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_reference_clustering_receives_batches": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_long_documents_reduce_distance_batch_size": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_list_keeps_document_order_and_individual_dtypes_and_dimensions": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pooling_supports_low_precision_dtypes": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_scipy_fallback_matches_fastcluster": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_no_op_when_pool_factor_1": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_num_protected_tokens_untouched": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_fractional_pool_factor": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pooled_rows_are_cluster_means": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestLambdaTokenPooling::test_applies_pool_fn_per_sample": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestLambdaTokenPooling::test_save_raises_not_implemented": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_hierarchical_pooling_round_trips_through_pickle": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_lambda_pooling_with_top_level_func_pickles": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_lambda_pooling_with_lambda_does_not_pickle": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_pools_documents": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_skips_queries": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_pools_queries_when_opted_in": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestTrainingGradientFlow::test_forward_backward_with_pooling_in_pipeline": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_long_documents_are_clustered_to_the_budget": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_short_documents_pass_through_unchanged": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_budget_boundary_is_inclusive": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_forward_applies_the_budget": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_config_round_trip": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_redundant_documents_receive_fewer_tokens": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_matches_budget_with_protected_tokens": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_forward_mask_and_gradient": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_preserves_float32_distances_under_cpu_autocast": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_handles_empty_and_short_documents": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_ties_can_compress_below_target": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_invalid_threshold": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_threshold_is_exclusive": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_invalid_budget": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_impossible_budget_and_invalid_samples": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestStraightThroughGradients::test_forward_values_match_with_and_without_gradients": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestStraightThroughGradients::test_each_member_receives_the_full_cluster_gradient": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_pool_factor_must_be_positive": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_num_protected_tokens_must_be_non_negative": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_pool_factor_and_max_tokens_are_mutually_exclusive": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_max_tokens_must_exceed_protected_tokens": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_tasks_accepts_a_bare_string": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_tasks_round_trip_through_config": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestForwardEdgeCases::test_forward_empty_batch": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestForwardEdgeCases::test_forward_fully_padded_row_in_batch": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestBaseForwardVariableLength::test_base_forward_via_lambda_pooling_variable_length": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_input_left_padded_with_mask": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function",
+      "covers _unbind_padded"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_input_empty_batch": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_bad_padding_side_raises": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_bad_padding_side_raises_even_with_mask": [
+      "tests/multi_vector_encoder/modules/test_token_pooling.py:103 outside any function"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_masked_pool_with_in_place_callback": [
+      "new test"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_inferred_padding_preserves_interior_zeros": [
+      "new test"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_zero_length_sequences": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2391,
+  "time": {
+    "timed_tests": 2294,
+    "all_s": 2116.865,
+    "selected_timed": 61,
+    "selected_s": 4.281
+  },
+  "durations": {
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_handles_empty_and_short_documents": 0.012,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_matches_budget_with_protected_tokens": 0.013,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_preserves_float32_distances_under_cpu_autocast": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_calibration_ties_can_compress_below_target": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_forward_mask_and_gradient": 0.031,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_impossible_budget_and_invalid_samples": 0.011,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_invalid_budget": 0.033,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_invalid_threshold": 0.023,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_redundant_documents_receive_fewer_tokens": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestAdaptivePooling::test_threshold_is_exclusive": 0.015,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestBaseForwardVariableLength::test_base_forward_via_lambda_pooling_variable_length": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_max_tokens_must_exceed_protected_tokens": 0.009,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_num_protected_tokens_must_be_non_negative": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_pool_factor_and_max_tokens_are_mutually_exclusive": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_pool_factor_must_be_positive": 0.025,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_tasks_accepts_a_bare_string": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestConstructorValidation::test_tasks_round_trip_through_config": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestForwardEdgeCases::test_forward_empty_batch": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestForwardEdgeCases::test_forward_fully_padded_row_in_batch": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_fractional_pool_factor": 0.029,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_list_keeps_document_order_and_individual_dtypes_and_dimensions": 0.017,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_long_documents_reduce_distance_batch_size": 0.47,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_no_op_when_pool_factor_1": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_num_protected_tokens_untouched": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pool_matches_scipy_clustering": 0.02,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pooled_rows_are_cluster_means": 0.011,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_pooling_supports_low_precision_dtypes": 0.075,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_reference_batches_match_scipy_values_and_gradients": 0.716,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_reference_clustering_receives_batches": 0.018,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestHierarchicalTokenPooling::test_scipy_fallback_matches_fastcluster": 0.015,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestLambdaTokenPooling::test_applies_pool_fn_per_sample": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestLambdaTokenPooling::test_save_raises_not_implemented": 0.017,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_budget_boundary_is_inclusive": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_config_round_trip": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_forward_applies_the_budget": 0.011,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_long_documents_are_clustered_to_the_budget": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestMaxTokensBudget::test_short_documents_pass_through_unchanged": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_hierarchical_pooling_round_trips_through_pickle": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_lambda_pooling_with_lambda_does_not_pickle": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPicklability::test_lambda_pooling_with_top_level_func_pickles": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_pools_documents": 0.013,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_pools_queries_when_opted_in": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPipelineModuleForward::test_forward_skips_queries": 0.03,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_3d_input_left_padding_round_trip": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_3d_input_returns_3d": 0.014,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_bad_input_type_raises": 0.009,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_empty_list_input": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_list_input_returns_list": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_task_outside_tasks_returns_input_unchanged": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestStraightThroughGradients::test_each_member_receives_the_full_cluster_gradient": 0.063,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestStraightThroughGradients::test_forward_values_match_with_and_without_gradients": 0.032,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestTrainingGradientFlow::test_forward_backward_with_pooling_in_pipeline": 0.308,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_bad_padding_side_raises": 0.008,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_bad_padding_side_raises_even_with_mask": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_input_empty_batch": 0.007,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_3d_input_left_padded_with_mask": 0.01,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_config_compatibility": 0.03,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_without_merging": 0.125,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_normalization_zero_centroid": 0.021,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_hierarchical_output_normalization_includes_protected_tokens": 0.009,
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::test_pooling_encode_and_saved_pipeline": 1.819
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.func._unbind_padded(embeddings,attention_mask,padding_side)",
+    "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling.class.testunbindandpadedge.method.test_inferred_padding_preserves_interior_zeros(self,side)",
+    "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling.class.testunbindandpadedge.method.test_masked_pool_with_in_place_callback(self)",
+    "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling.class.testunbindandpadedge.method.test_zero_length_sequences(self,side)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestPoolShapeInvariants::test_3d_unbind_preserves_middle_zero_row": [
+      "python://sentence-transformers/module/tests.conftest.func._clear_warning_once_cache()",
+      "python://sentence-transformers/module/tests.conftest.func.clear_warning_once_cache()",
+      "python://sentence-transformers/module/tests.conftest.func.mock_hub_info()",
+      "python://sentence-transformers/module/tests.conftest.func.cache_hub_revision_resolution()",
+      "python://sentence-transformers/module/tests.conftest.func.cache_hub_revision_resolution().func.cached_resolve_revision(repo_id,repo_type,revision,cache_dir,local_files_only,token)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.func._unbind_padded(embeddings,attention_mask,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.func._pad_to_3d(embeddings,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.base.modules.module.class.module.method.__init__(self,args,kwargs)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.__init__(self,tasks)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.applies_to(self,task)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.pool(self,embeddings,task,attention_mask,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method._pool_documents(self,embeddings)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.lambdatokenpooling.method.__init__(self,pool_fn,tasks)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.lambdatokenpooling.method.pool_one(self,embedding,kwargs)",
+      "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling.func._seed()",
+      "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling"
+    ],
+    "tests/multi_vector_encoder/modules/test_token_pooling.py::TestUnbindAndPadEdge::test_left_pad_middle_zero_preserved_no_mask": [
+      "python://sentence-transformers/module/tests.conftest.func._clear_warning_once_cache()",
+      "python://sentence-transformers/module/tests.conftest.func.clear_warning_once_cache()",
+      "python://sentence-transformers/module/tests.conftest.func.mock_hub_info()",
+      "python://sentence-transformers/module/tests.conftest.func.cache_hub_revision_resolution()",
+      "python://sentence-transformers/module/tests.conftest.func.cache_hub_revision_resolution().func.cached_resolve_revision(repo_id,repo_type,revision,cache_dir,local_files_only,token)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.func._unbind_padded(embeddings,attention_mask,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.func._pad_to_3d(embeddings,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.base.modules.module.class.module.method.__init__(self,args,kwargs)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.__init__(self,tasks)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.applies_to(self,task)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method.pool(self,embeddings,task,attention_mask,padding_side)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.basetokenpooling.method._pool_documents(self,embeddings)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.lambdatokenpooling.method.__init__(self,pool_fn,tasks)",
+      "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.modules.token_pooling.class.lambdatokenpooling.method.pool_one(self,embedding,kwargs)",
+      "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling.func._seed()",
+      "python://sentence-transformers/module/tests.multi_vector_encoder.modules.test_token_pooling"
+    ]
+  },
+  "not_listed": []
+}

@@ -1,0 +1,549 @@
+{
+  "tests": {
+    "tests/util/test_hard_negatives.py::test_basic_functionality": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_column_names": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_fully_custom_column_names": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_separate_corpus": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_detailed": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_with_multiple_positives_non_faiss": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_with_only_min_score": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_min_score_preserves_random_candidate_pool": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_range_parameters": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_score_filters": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_margin_parameters": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_num_negatives": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_sampling_strategies": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_prompts": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_include_positives": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_include_positives_warning": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_include_positives_with_labeled_formats": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_output_formats": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_triplet_output_scores_match_similarity": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_n_tuple_output_scores_match_similarity": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_n_tuple_scores_alias_output_scores_match_similarity": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_labeled_pair_output_scores_match_similarity": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_labeled_list_output_scores_match_similarity": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_batch_size": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss_rejects_distance_metrics": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_non_faiss_batched_search_matches_single_batch": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cache": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cache_respects_prompt": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_multiple_positives_per_query": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_formatted_dataset": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_custom_dataset_transform": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_uneven_positives_match_expected_rows": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss_multiple_positives_matches_non_faiss": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k_with_cross_encoder": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_deprecated_parameters": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_margin_with_default_range_max": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process_pool_cleanup": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_empty_dataset": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_unknown_column_name_raises": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_invalid_sampling_strategy_raises": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_num_negatives_exceeds_range_window": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_num_negatives_must_be_positive": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_num_negatives_exceeds_range_window_capped_by_faiss": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_use_faiss_on_cpu_is_not_capped": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_num_negatives_matching_range_window_is_allowed": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_range_min_must_be_non_negative": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_range_min_must_be_below_range_max": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_range_min_above_faiss_capped_range_max": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_larger_dataset_with_combinations": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_prompt_combinations": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_n_tuple_scores_format_details": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_tiny_corpus": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_verbose_mode": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_mine_hard_negatives_with_prompt": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_multiple_positives": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_missing_negatives": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_min_score_after_margin_removes_all_candidates": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_min_score_counts_only_remaining_candidates": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_relative_margin_with_negative_positive_score": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_range_max_larger_than_corpus_does_not_crash": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_missing_negatives_message_names_range_max": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_one_column_dataset_raises_value_error": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_mining_converts_only_pair_columns": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_anchor_is_not_mined_as_its_own_negative": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_anchor_exclusion_preserves_candidate_window": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_without_score_filters": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/util/test_hard_negatives.py::test_corpus_input_types": [
+      "tests/util/test_hard_negatives.py:947 outside any function",
+      "covers mine_hard_negatives"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_mining_respects_similarity_fn": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 70,
+    "selected_s": 32.392
+  },
+  "durations": {
+    "tests/util/test_hard_negatives.py::test_anchor_exclusion_preserves_candidate_window": 0.231,
+    "tests/util/test_hard_negatives.py::test_anchor_is_not_mined_as_its_own_negative": 0.103,
+    "tests/util/test_hard_negatives.py::test_basic_functionality": 0.494,
+    "tests/util/test_hard_negatives.py::test_batch_size": 0.128,
+    "tests/util/test_hard_negatives.py::test_cache": 0.1,
+    "tests/util/test_hard_negatives.py::test_cache_respects_prompt": 0.104,
+    "tests/util/test_hard_negatives.py::test_column_names": 0.109,
+    "tests/util/test_hard_negatives.py::test_corpus_input_types": 0.283,
+    "tests/util/test_hard_negatives.py::test_cross_encoder": 0.457,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_detailed": 0.409,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_with_only_min_score": 0.58,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_without_score_filters": 0.353,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_with_multiple_positives_non_faiss": 0.559,
+    "tests/util/test_hard_negatives.py::test_custom_dataset_transform": 0.145,
+    "tests/util/test_hard_negatives.py::test_deprecated_parameters": 0.164,
+    "tests/util/test_hard_negatives.py::test_empty_dataset": 0.08,
+    "tests/util/test_hard_negatives.py::test_faiss": 0.475,
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k": 0.172,
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k_with_cross_encoder": 0.458,
+    "tests/util/test_hard_negatives.py::test_faiss_multiple_positives_matches_non_faiss": 0.104,
+    "tests/util/test_hard_negatives.py::test_faiss_rejects_distance_metrics": 0.014,
+    "tests/util/test_hard_negatives.py::test_formatted_dataset": 0.577,
+    "tests/util/test_hard_negatives.py::test_fully_custom_column_names": 0.24,
+    "tests/util/test_hard_negatives.py::test_include_positives": 0.094,
+    "tests/util/test_hard_negatives.py::test_include_positives_warning": 5.399,
+    "tests/util/test_hard_negatives.py::test_include_positives_with_labeled_formats": 0.137,
+    "tests/util/test_hard_negatives.py::test_invalid_sampling_strategy_raises": 0.01,
+    "tests/util/test_hard_negatives.py::test_labeled_list_output_scores_match_similarity": 1.381,
+    "tests/util/test_hard_negatives.py::test_labeled_pair_output_scores_match_similarity": 1.154,
+    "tests/util/test_hard_negatives.py::test_larger_dataset_with_combinations": 0.142,
+    "tests/util/test_hard_negatives.py::test_margin_parameters": 0.207,
+    "tests/util/test_hard_negatives.py::test_margin_with_default_range_max": 0.127,
+    "tests/util/test_hard_negatives.py::test_min_score_after_margin_removes_all_candidates": 0.094,
+    "tests/util/test_hard_negatives.py::test_min_score_counts_only_remaining_candidates": 0.041,
+    "tests/util/test_hard_negatives.py::test_min_score_preserves_random_candidate_pool": 0.096,
+    "tests/util/test_hard_negatives.py::test_mine_hard_negatives_with_prompt": 0.359,
+    "tests/util/test_hard_negatives.py::test_mining_converts_only_pair_columns": 0.067,
+    "tests/util/test_hard_negatives.py::test_missing_negatives": 4.533,
+    "tests/util/test_hard_negatives.py::test_missing_negatives_message_names_range_max": 0.299,
+    "tests/util/test_hard_negatives.py::test_multi_process_pool_cleanup": 0.164,
+    "tests/util/test_hard_negatives.py::test_multiple_positives": 3.793,
+    "tests/util/test_hard_negatives.py::test_multiple_positives_per_query": 0.083,
+    "tests/util/test_hard_negatives.py::test_n_tuple_output_scores_match_similarity": 0.65,
+    "tests/util/test_hard_negatives.py::test_n_tuple_scores_alias_output_scores_match_similarity": 0.809,
+    "tests/util/test_hard_negatives.py::test_n_tuple_scores_format_details": 0.233,
+    "tests/util/test_hard_negatives.py::test_non_faiss_batched_search_matches_single_batch": 0.118,
+    "tests/util/test_hard_negatives.py::test_num_negatives": 0.121,
+    "tests/util/test_hard_negatives.py::test_num_negatives_exceeds_range_window": 0.171,
+    "tests/util/test_hard_negatives.py::test_num_negatives_exceeds_range_window_capped_by_faiss": 0.108,
+    "tests/util/test_hard_negatives.py::test_num_negatives_matching_range_window_is_allowed": 0.317,
+    "tests/util/test_hard_negatives.py::test_num_negatives_must_be_positive": 0.385,
+    "tests/util/test_hard_negatives.py::test_one_column_dataset_raises_value_error": 0.014,
+    "tests/util/test_hard_negatives.py::test_output_formats": 0.343,
+    "tests/util/test_hard_negatives.py::test_prompt_combinations": 0.311,
+    "tests/util/test_hard_negatives.py::test_prompts": 0.083,
+    "tests/util/test_hard_negatives.py::test_range_max_larger_than_corpus_does_not_crash": 0.043,
+    "tests/util/test_hard_negatives.py::test_range_min_above_faiss_capped_range_max": 0.117,
+    "tests/util/test_hard_negatives.py::test_range_min_must_be_below_range_max": 0.197,
+    "tests/util/test_hard_negatives.py::test_range_min_must_be_non_negative": 0.083,
+    "tests/util/test_hard_negatives.py::test_range_parameters": 0.099,
+    "tests/util/test_hard_negatives.py::test_relative_margin_with_negative_positive_score": 0.036,
+    "tests/util/test_hard_negatives.py::test_sampling_strategies": 0.102,
+    "tests/util/test_hard_negatives.py::test_score_filters": 0.107,
+    "tests/util/test_hard_negatives.py::test_separate_corpus": 0.307,
+    "tests/util/test_hard_negatives.py::test_tiny_corpus": 0.123,
+    "tests/util/test_hard_negatives.py::test_triplet_output_scores_match_similarity": 1.157,
+    "tests/util/test_hard_negatives.py::test_uneven_positives_match_expected_rows": 1.31,
+    "tests/util/test_hard_negatives.py::test_unknown_column_name_raises": 0.024,
+    "tests/util/test_hard_negatives.py::test_use_faiss_on_cpu_is_not_capped": 0.363,
+    "tests/util/test_hard_negatives.py::test_verbose_mode": 0.142
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.util.hard_negatives.func.mine_hard_negatives(dataset,model,anchor_column_name,positive_column_name,corpus,cross_encoder,range_min,range_max,max_score,min_score,absolute_margin,relative_margin,num_negatives,sampling_strategy,query_prompt_name,query_prompt,corpus_prompt_name,corpus_prompt,include_positives,output_format,output_scores,batch_size,faiss_batch_size,use_faiss,use_multi_process,verbose,cache_folder,as_triplets,margin)",
+    "python://sentence-transformers/module/tests.util.test_hard_negatives.func.test_mining_respects_similarity_fn(similarity_fn_name,use_faiss,expected_negative,expected_scores)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

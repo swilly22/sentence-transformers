@@ -1,0 +1,738 @@
+{
+  "tests": {
+    "tests/cross_encoder/test_model.py::test_classifier_dropout_is_set": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_classifier_dropout_default_value": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_init_does_not_mutate_kwargs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_load_with_revision": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_scores_are_floats": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_rejects_a_single_input_as_documents": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_returns_scored_documents_for_reordered_series": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_rejects_negative_top_k": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_convert_kwargs_deprecated": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_apply_softmax_deprecated": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_rank_multiple_labels": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_softmax": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_softmax_single_label": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_low_precision_logits_upcast_to_float32": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_single_input": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_1d_pair": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_2d_pairs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_empty": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_numpy_empty": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_numpy_1d_pair": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_numpy_2d_pairs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_batch_size_1": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_empty_predict": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_output_types": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_safe_serialization": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_bfloat16": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_device_assignment": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_device_switching": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_num_labels_fresh_model": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_num_labels_from_dense_scores_module": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::test_num_labels_ignores_dense_without_scores_output": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::test_config_and_model_none_without_transformer": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::test_default_activation_fn_without_transformer": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::test_push_to_hub": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_init_args_decorator": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_rank_args_decorator": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_logger_warning": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_with_falsey_activation_override": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_explicit_activation_overrides_unconstructible_saved_activation": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_kwargs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_config": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_config_custom": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_save_warns_for_plain_function_activation_fn": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_default_activation_fn": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_max_length": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_with_dataset_column": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_per_call_processing_kwargs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_replacing_a_rejected_chat_template_takes_effect": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_preprocess_raises_on_non_text_pair_without_pair_roles": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_chat_template_without_pair_roles": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_mixed_batch_containing_a_pair": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_with_pair_roles": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_that_only_echoes_the_role": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_message_input_with_a_single_pair_role_is_not_checked": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_probe_uses_the_configured_chat_template_kwargs": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_conversion_ignores_source_prompts_and_default_prompt_name": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_routes_through_module_call": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_fp32_selection_and_overrides": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_precision_gradients_and_parameter_identity": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_selection_replacement_validation_and_defaults": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_invalid_config_selection": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_unsupported_modules_and_backends": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_copy_pickle_and_compile": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_accelerate_hooks": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_accelerate_hook_preserves_custom_forward_rejection": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_transformers_heads_and_tied_embeddings": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_peft_modules_to_save_selection": [
+      "tests/cross_encoder/test_model.py:1329 outside any function"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_cross_encoder_checkpoint": [
+      "tests/cross_encoder/test_model.py:1329 outside any function",
+      "covers _load_default_modules"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded",
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_backbone_settings_pass_through_model_kwargs": [
+      "covers _load_default_modules"
+    ],
+    "tests/test_kernels.py::test_model_kwargs_can_disable_backbone_with_top_level_config": [
+      "covers _load_default_modules"
+    ],
+    "tests/test_kernels.py::test_all_models_enable_loaded_backbone_defaults": [
+      "covers _load_default_modules"
+    ],
+    "tests/test_merging.py::test_transformer_models": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_cross_encoder": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_save_load_roundtrip_cross_encoder": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_push_to_hub_create_pr_commit_description_cross_encoder": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_checkpointing_enable": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_device_map_controls_placement": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_encode_does_not_move_a_model_that_is_already_in_place": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_encode_moves_a_model_that_is_not_in_place": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_offloaded_inference_for_each_model_family": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::test_cpu_dtype_warning_once": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model_type_subclass.py::test_model_type_inherited_for_cross_encoder_subclass": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_trainer.py::test_loss_requires_model": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_trainer.py::test_model_init_with_default_loss": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model_card.py::test_model_card_base": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model_card.py::test_model_card_set_transform": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_multi_dataset_errors": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompt_task_columns": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompts": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompts_per_column_rejected": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_router_mapping_per_column_rejected": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_trainer_tensor_formatted_labels": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_fit_saves_best_model_and_calls_callback_after_each_epoch": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_old_fit_callback_receives_primary_score": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_fit_with_loss_fct": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_fit_with_custom_batch_sampler": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers _load_default_modules"
+    ],
+    "tests/sentence_transformer/test_model.py::test_conversion_ignores_source_prompts_and_default_prompt_name": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestCrossEncoderPreprocess::test_preprocess": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestSentenceTransformerPreprocess::test_preprocess": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestSparseEncoderPreprocess::test_preprocess": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestCrossEncoderPreprocess::test_preprocess_accepts_prompt": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestSentenceTransformerPreprocess::test_preprocess_accepts_prompt": [
+      "covers _load_default_modules"
+    ],
+    "tests/base/test_model.py::TestSparseEncoderPreprocess::test_preprocess_accepts_prompt": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model_card.py::TestGenerateUsageSnippetCrossEncoder::test_cross_encoder_multimodal_run_usage_snippet": [
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder": [
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_detailed": [
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_with_multiple_positives_non_faiss": [
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_with_only_min_score": [
+      "covers _load_default_modules"
+    ],
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k_with_cross_encoder": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_misc.py::test_csv_output_has_one_line_per_row": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_misc.py::test_nano_preserves_child_metrics_and_model_card": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nano_reranking_aggregates_tasks_with_underscores": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nano_reranking_evaluators_write_separate_csv_files": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nanobeir_compatibility": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_reranking.py::test_negative_format": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_reranking.py::test_documents_format": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_reranking.py::test_no_relevant_docs_in_documents": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_reranking.py::test_single_sample": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/evaluation/test_reranking.py::test_string_positive": [
+      "covers _load_default_modules"
+    ],
+    "tests/cross_encoder/test_model.py::test_default_logit_score_tokens": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 118,
+    "selected_s": 234.608
+  },
+  "durations": {
+    "tests/base/test_model.py::TestCrossEncoderPreprocess::test_preprocess": 1.568,
+    "tests/base/test_model.py::TestCrossEncoderPreprocess::test_preprocess_accepts_prompt": 0.24,
+    "tests/base/test_model.py::TestSentenceTransformerPreprocess::test_preprocess": 0.232,
+    "tests/base/test_model.py::TestSentenceTransformerPreprocess::test_preprocess_accepts_prompt": 0.146,
+    "tests/base/test_model.py::TestSparseEncoderPreprocess::test_preprocess": 0.487,
+    "tests/base/test_model.py::TestSparseEncoderPreprocess::test_preprocess_accepts_prompt": 0.215,
+    "tests/base/test_model.py::test_checkpointing_enable": 2.325,
+    "tests/base/test_model.py::test_cpu_dtype_warning_once": 1.708,
+    "tests/base/test_model.py::test_cross_encoder": 0.247,
+    "tests/base/test_model.py::test_device_map_controls_placement": 2.722,
+    "tests/base/test_model.py::test_encode_does_not_move_a_model_that_is_already_in_place": 1.379,
+    "tests/base/test_model.py::test_encode_moves_a_model_that_is_not_in_place": 2.589,
+    "tests/base/test_model.py::test_push_to_hub_create_pr_commit_description_cross_encoder": 0.337,
+    "tests/base/test_model.py::test_save_load_roundtrip_cross_encoder": 0.512,
+    "tests/base/test_model_type_subclass.py::test_model_type_inherited_for_cross_encoder_subclass": 0.862,
+    "tests/base/test_trainer.py::test_loss_requires_model": 2.53,
+    "tests/base/test_trainer.py::test_model_init_with_default_loss": 1.398,
+    "tests/cross_encoder/evaluation/test_misc.py::test_csv_output_has_one_line_per_row": 0.521,
+    "tests/cross_encoder/evaluation/test_misc.py::test_nano_preserves_child_metrics_and_model_card": 0.829,
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nano_reranking_aggregates_tasks_with_underscores": 0.639,
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nano_reranking_evaluators_write_separate_csv_files": 0.964,
+    "tests/cross_encoder/evaluation/test_nano_reranking.py::test_nanobeir_compatibility": 0.152,
+    "tests/cross_encoder/evaluation/test_reranking.py::test_documents_format": 0.175,
+    "tests/cross_encoder/evaluation/test_reranking.py::test_negative_format": 0.215,
+    "tests/cross_encoder/evaluation/test_reranking.py::test_no_relevant_docs_in_documents": 0.092,
+    "tests/cross_encoder/evaluation/test_reranking.py::test_single_sample": 0.107,
+    "tests/cross_encoder/evaluation/test_reranking.py::test_string_positive": 0.09,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_accelerate_hook_preserves_custom_forward_rejection": 0.011,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_accelerate_hooks": 0.074,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_copy_pickle_and_compile": 4.341,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_cross_encoder_checkpoint": 0.987,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_invalid_config_selection": 0.062,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_peft_modules_to_save_selection": 0.016,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_fp32_selection_and_overrides": 0.257,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_selection_replacement_validation_and_defaults": 0.029,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_transformers_heads_and_tied_embeddings": 0.065,
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_unsupported_modules_and_backends": 0.048,
+    "tests/cross_encoder/test_model.py::test_bfloat16": 0.265,
+    "tests/cross_encoder/test_model.py::test_classifier_dropout_default_value": 0.185,
+    "tests/cross_encoder/test_model.py::test_classifier_dropout_is_set": 1.994,
+    "tests/cross_encoder/test_model.py::test_config_and_model_none_without_transformer": 0.232,
+    "tests/cross_encoder/test_model.py::test_conversion_ignores_source_prompts_and_default_prompt_name": 0.266,
+    "tests/cross_encoder/test_model.py::test_default_activation_fn": 0.184,
+    "tests/cross_encoder/test_model.py::test_default_activation_fn_without_transformer": 0.534,
+    "tests/cross_encoder/test_model.py::test_empty_predict": 0.824,
+    "tests/cross_encoder/test_model.py::test_explicit_activation_overrides_unconstructible_saved_activation": 0.509,
+    "tests/cross_encoder/test_model.py::test_init_args_decorator": 0.084,
+    "tests/cross_encoder/test_model.py::test_init_does_not_mutate_kwargs": 0.648,
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_1d_pair": 0.199,
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_2d_pairs": 0.234,
+    "tests/cross_encoder/test_model.py::test_is_singular_input_numpy_empty": 0.205,
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_config": 1.913,
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_config_custom": 0.712,
+    "tests/cross_encoder/test_model.py::test_load_activation_fn_from_kwargs": 1.697,
+    "tests/cross_encoder/test_model.py::test_load_with_revision": 1.583,
+    "tests/cross_encoder/test_model.py::test_logger_warning": 0.716,
+    "tests/cross_encoder/test_model.py::test_max_length": 1.034,
+    "tests/cross_encoder/test_model.py::test_message_input_with_a_single_pair_role_is_not_checked": 0.187,
+    "tests/cross_encoder/test_model.py::test_num_labels_fresh_model": 0.189,
+    "tests/cross_encoder/test_model.py::test_num_labels_from_dense_scores_module": 0.821,
+    "tests/cross_encoder/test_model.py::test_num_labels_ignores_dense_without_scores_output": 0.238,
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_that_only_echoes_the_role": 0.157,
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_with_pair_roles": 0.153,
+    "tests/cross_encoder/test_model.py::test_predict_batch_size_1": 0.345,
+    "tests/cross_encoder/test_model.py::test_predict_low_precision_logits_upcast_to_float32": 0.285,
+    "tests/cross_encoder/test_model.py::test_predict_numpy_1d_pair": 0.245,
+    "tests/cross_encoder/test_model.py::test_predict_numpy_2d_pairs": 0.3,
+    "tests/cross_encoder/test_model.py::test_predict_numpy_empty": 0.187,
+    "tests/cross_encoder/test_model.py::test_predict_output_types": 0.823,
+    "tests/cross_encoder/test_model.py::test_predict_per_call_processing_kwargs": 0.314,
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_chat_template_without_pair_roles": 0.154,
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_mixed_batch_containing_a_pair": 0.173,
+    "tests/cross_encoder/test_model.py::test_predict_rank_args_decorator": 0.649,
+    "tests/cross_encoder/test_model.py::test_predict_routes_through_module_call": 0.189,
+    "tests/cross_encoder/test_model.py::test_predict_single_input": 0.555,
+    "tests/cross_encoder/test_model.py::test_predict_softmax": 0.226,
+    "tests/cross_encoder/test_model.py::test_predict_softmax_single_label": 0.338,
+    "tests/cross_encoder/test_model.py::test_predict_with_dataset_column": 0.194,
+    "tests/cross_encoder/test_model.py::test_predict_with_falsey_activation_override": 0.271,
+    "tests/cross_encoder/test_model.py::test_preprocess_raises_on_non_text_pair_without_pair_roles": 0.15,
+    "tests/cross_encoder/test_model.py::test_probe_uses_the_configured_chat_template_kwargs": 0.207,
+    "tests/cross_encoder/test_model.py::test_push_to_hub": 0.411,
+    "tests/cross_encoder/test_model.py::test_rank": 0.43,
+    "tests/cross_encoder/test_model.py::test_rank_apply_softmax_deprecated": 0.416,
+    "tests/cross_encoder/test_model.py::test_rank_convert_kwargs_deprecated": 0.593,
+    "tests/cross_encoder/test_model.py::test_rank_multiple_labels": 0.29,
+    "tests/cross_encoder/test_model.py::test_rank_rejects_a_single_input_as_documents": 0.337,
+    "tests/cross_encoder/test_model.py::test_rank_rejects_negative_top_k": 0.176,
+    "tests/cross_encoder/test_model.py::test_rank_returns_scored_documents_for_reordered_series": 0.188,
+    "tests/cross_encoder/test_model.py::test_rank_scores_are_floats": 0.322,
+    "tests/cross_encoder/test_model.py::test_replacing_a_rejected_chat_template_takes_effect": 0.213,
+    "tests/cross_encoder/test_model.py::test_safe_serialization": 0.783,
+    "tests/cross_encoder/test_model.py::test_save_warns_for_plain_function_activation_fn": 1.918,
+    "tests/cross_encoder/test_model_card.py::TestGenerateUsageSnippetCrossEncoder::test_cross_encoder_multimodal_run_usage_snippet": 0.151,
+    "tests/cross_encoder/test_model_card.py::test_model_card_base": 2.316,
+    "tests/cross_encoder/test_model_card.py::test_model_card_set_transform": 0.31,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 99.577,
+    "tests/cross_encoder/test_trainer.py::test_fit_saves_best_model_and_calls_callback_after_each_epoch": 3.595,
+    "tests/cross_encoder/test_trainer.py::test_fit_with_custom_batch_sampler": 0.228,
+    "tests/cross_encoder/test_trainer.py::test_fit_with_loss_fct": 2.049,
+    "tests/cross_encoder/test_trainer.py::test_old_fit_callback_receives_primary_score": 1.097,
+    "tests/cross_encoder/test_trainer.py::test_trainer": 12.63,
+    "tests/cross_encoder/test_trainer.py::test_trainer_multi_dataset_errors": 1.603,
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompt_task_columns": 6.016,
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompts": 15.868,
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompts_per_column_rejected": 0.209,
+    "tests/cross_encoder/test_trainer.py::test_trainer_router_mapping_per_column_rejected": 0.187,
+    "tests/cross_encoder/test_trainer.py::test_trainer_tensor_formatted_labels": 1.343,
+    "tests/sentence_transformer/test_model.py::test_conversion_ignores_source_prompts_and_default_prompt_name": 0.817,
+    "tests/test_kernels.py::test_all_models_enable_loaded_backbone_defaults": 0.829,
+    "tests/test_kernels.py::test_backbone_settings_pass_through_model_kwargs": 0.765,
+    "tests/test_kernels.py::test_model_kwargs_can_disable_backbone_with_top_level_config": 0.662,
+    "tests/test_merging.py::test_transformer_models": 25.277,
+    "tests/util/test_hard_negatives.py::test_cross_encoder": 0.457,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_detailed": 0.409,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_rescores_with_only_min_score": 0.58,
+    "tests/util/test_hard_negatives.py::test_cross_encoder_with_multiple_positives_non_faiss": 0.559,
+    "tests/util/test_hard_negatives.py::test_faiss_corpus_smaller_than_k_with_cross_encoder": 0.458
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.cross_encoder.model.class.crossencoder.method._load_default_modules(self,model_name_or_path,token,cache_folder,revision,trust_remote_code,local_files_only,model_kwargs,processor_kwargs,config_kwargs)",
+    "python://sentence-transformers/module/tests.cross_encoder.test_model.func.test_default_logit_score_tokens(tmp_path,tokens,unk_token)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

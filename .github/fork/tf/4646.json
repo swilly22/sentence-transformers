@@ -1,0 +1,376 @@
+{
+  "tests": {
+    "tests/util/test_retrieval.py::test_semantic_search": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_semantic_search_input_formats": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_preserves_centers": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection",
+      "changed test"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_empty_input": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_numpy_input": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_similarities_equal_to_threshold": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_mixed_community_sizes": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "covers community_detection"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "tests/util/test_retrieval.py:383 outside any function",
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining": [
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_float16_below_threshold": [
+      "tests/util/test_retrieval.py:383 outside any function",
+      "new test"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 23,
+    "selected_s": 3.053
+  },
+  "durations": {
+    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": 0.023,
+    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": 0.008,
+    "tests/util/test_retrieval.py::test_community_detection_empty_input": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": 0.013,
+    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": 0.116,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": 0.006,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": 0.007,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": 0.025,
+    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": 0.008,
+    "tests/util/test_retrieval.py::test_community_detection_numpy_input": 0.005,
+    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": 0.007,
+    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": 0.012,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": 0.303,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": 0.019,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": 0.015,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": 0.026,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": 0.116,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": 1.621,
+    "tests/util/test_retrieval.py::test_semantic_search": 0.055,
+    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": 0.404,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": 0.024,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": 0.022,
+    "tests/util/test_retrieval.py::test_semantic_search_input_formats": 0.208
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.util.retrieval.func.community_detection(embeddings,threshold,min_community_size,batch_size,show_progress_bar)",
+    "python://sentence-transformers/module/tests.util.test_retrieval.func.test_community_detection_float16_below_threshold()",
+    "python://sentence-transformers/module/tests.util.test_retrieval.func.test_community_detection_preserves_centers(angles,dtype,expected,batch_size,device)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

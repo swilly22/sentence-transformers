@@ -1,0 +1,274 @@
+{
+  "tests": {
+    "tests/base/test_trainer.py::test_loss_requires_model": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_loss_model_alias_uses_wrapped_model": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_ddp_rejects_trainable_loss_parameters": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_ddp_allows_gist_guides": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_model_init_recreates_loss": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_model_init_rejects_loss_instances": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_model_init_with_default_loss": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_push_from_checkpoint_copies_full_layout": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_push_from_checkpoint_skips_when_end_strategy": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_load_from_checkpoint_reloads_custom_module_classes": [
+      "tests/base/test_trainer.py:467 outside any function",
+      "covers _load_from_checkpoint"
+    ],
+    "tests/base/test_trainer.py::test_load_from_checkpoint_preserves_compiled_model": [
+      "tests/base/test_trainer.py:467 outside any function",
+      "covers _load_from_checkpoint"
+    ],
+    "tests/base/test_trainer.py::test_track_loss_components_detaches_the_accumulated_values": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_track_loss_components_replaces_nonfinite_with_the_running_mean": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/base/test_trainer.py::test_multi_objective_training_only_updates_active_loss": [
+      "tests/base/test_trainer.py:467 outside any function"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": [
+      "covers _load_from_checkpoint"
+    ],
+    "tests/base/test_trainer.py::test_load_from_checkpoint_named_adapter": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 17,
+    "selected_s": 105.057
+  },
+  "durations": {
+    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": 2.667,
+    "tests/base/test_trainer.py::test_ddp_allows_gist_guides": 3.881,
+    "tests/base/test_trainer.py::test_ddp_rejects_trainable_loss_parameters": 2.407,
+    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": 0.634,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 28.701,
+    "tests/base/test_trainer.py::test_load_from_checkpoint_preserves_compiled_model": 5.628,
+    "tests/base/test_trainer.py::test_load_from_checkpoint_reloads_custom_module_classes": 1.39,
+    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": 3.165,
+    "tests/base/test_trainer.py::test_loss_model_alias_uses_wrapped_model": 1.932,
+    "tests/base/test_trainer.py::test_loss_requires_model": 2.53,
+    "tests/base/test_trainer.py::test_model_init_rejects_loss_instances": 2.339,
+    "tests/base/test_trainer.py::test_model_init_with_default_loss": 1.398,
+    "tests/base/test_trainer.py::test_push_from_checkpoint_copies_full_layout": 0.39,
+    "tests/base/test_trainer.py::test_push_from_checkpoint_skips_when_end_strategy": 0.476,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 47.446,
+    "tests/base/test_trainer.py::test_track_loss_components_detaches_the_accumulated_values": 0.006,
+    "tests/base/test_trainer.py::test_track_loss_components_replaces_nonfinite_with_the_running_mean": 0.067
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.base.trainer.class.basetrainer.method._load_from_checkpoint(self,checkpoint_path)",
+    "python://sentence-transformers/module/tests.base.test_trainer.func.test_load_from_checkpoint_named_adapter(stsb_bert_tiny_model,tmp_path,modules_to_save,minimum)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

@@ -1,0 +1,625 @@
+{
+  "tests": {
+    "tests/multi_vector_encoder/test_model.py::test_loads_with_default_modules": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_default_colbert_attributes": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_bare_checkpoint_gets_no_expansion": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_query_pads_to_expansion_length": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_chat_template_receives_task_kwarg": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_task_not_forwarded_to_templates_that_ignore_it": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_strategy_invalid_value_raises": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_unknown_key_raises": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_requires_length": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_rejects_count_key": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_requires_mask_or_eos_token": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_token_not_in_vocab_raises": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_resolve_retrieval_model_class_from_peft_config": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_gradient_checkpointing_skips_unsupporting_wrapper": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_prefix_added_token_repaired_to_single_piece": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_setter_validates_post_init": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_varies_with_length": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_routes_through_module_call": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_forwards_module_kwargs": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_skiplist_removes_punctuation": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_keep_only_token_ids_restricts_document_mask": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_keep_only_token_ids_none_is_noop": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_tasks_gate": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_repads_flash_attention_flattened_features": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_tasks_round_trips_through_config": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_drops_unresolvable_words": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_keeps_explicit_unk_token": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_all_unresolvable_yields_none": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_default_skiplist_keeps_punctuation": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_stanford_metadata_seeds_skiplist_from_mask_punctuation": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_translates_pylate_expansion": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_composes_pylate_prefix_with_prompts": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_loads_native_retriever_archetype": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_loads_stanford_colbert_archetype": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_stanford_colbert_archetype_without_metadata_uses_defaults": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_stanford_colbert_archetype_keeps_caller_prompts": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_formats": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_singular_input_unwraps": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_defaults_to_tensors_on_model_device": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_convert_to_tensor_is_rejected_by_name": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_similarity_returns_maxsim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_save_and_load_round_trip": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_convert_dense_sentence_transformer_resets_similarity_to_maxsim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_convert_dense_st_with_dense_head_redirects_to_token_level": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_io_nameless_dense_config_defaults_to_token_level": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_pinned_sentence_level_dense_survives_load": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_returns_feature_dicts": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_rejects_unknown": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_with_prompt": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_ignores_convert_flags": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_conversion_ignores_prompts_from_sparse_save": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_pylate_marked_conversion_defaults_punctuation_skiplist": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_clamps_topk_to_token_pool": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_rejects_non_positive_topk": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_upcasts_integer_embeddings": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_derives_query_padding_mask": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_keeps_retrieved_negative_similarities": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_colbert_kd_scores_are_the_block_diagonal_of_the_matrix": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scores_keep_float32_through_delegation": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_half_precision_accumulates_in_float32": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_fully_masked_document_scores_sentinel": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_without_mask_excludes_zero_pad_rows": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_ir_evaluator_rejects_compiled_xtr_scoring": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_similarity_fn_name_setter_rejects_unsupported": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_reads_back_supported_similarity": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_records_per_position_mask": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_multi_vector_mask_respects_partial_expansion_positions": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_without_mask_module_warns": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_user_constructed_model_with_prefix_prompts_round_trips": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_native_save_keeps_plain_transformer_unchanged": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_pylate_shape_save_round_trips_to_new_query_expansion": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_hierarchical_pooling_helper_reduces_token_count": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_compounds_and_notes_when_module_present": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_note_skipped_for_unpooled_tasks": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_applies_to_raw_output": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_skips_queries": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_truncate_dim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_oversized_truncate_dim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_truncation_with_low_precision_padding": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_init_truncate_dim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_init_truncate_dim_save_load": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_defaults_and_overrides": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_does_not_change_forward": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_is_not_saved": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_encode_empty_list": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_similarity_forwards_scoring_kwargs": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_similarity_singular_query": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_similarity_function_enum_has_maxsim": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_basic_shapes": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_padded_tensor_without_mask_excludes_zero_rows": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_document_chunking_matches_unchunked": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scoring_callable_query_major": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scoring_callable_shape": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_pad_expansion_query_length_conflict_raises": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_max_length_override_loses_to_expansion_wins_elsewhere": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_prompt_length_ignores_query_expansion": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_with_message_backbone_raises": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_skiplist_words_set_at_init_and_resolved_on_demand": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_z_counts_retrieved_query_tokens": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_kd_scores_gathers_own_document_groups": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_chunk_budget_matches_single_matmul": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function",
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scorers_match_the_maxsim_keyword_surface": [
+      "tests/multi_vector_encoder/test_model.py:1950 outside any function"
+    ],
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/losses/test_misc.py::test_pairwise_scorers_match_the_diagonal_of_their_matrix_form": [
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/losses/test_misc.py::test_margin_mse_accepts_xtr_pairwise_metric": [
+      "covers xtr_scores"
+    ],
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_mixed_bfloat16_and_numpy": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 103,
+    "selected_s": 187.913
+  },
+  "durations": {
+    "tests/multi_vector_encoder/losses/test_misc.py::test_margin_mse_accepts_xtr_pairwise_metric": 0.012,
+    "tests/multi_vector_encoder/losses/test_misc.py::test_pairwise_scorers_match_the_diagonal_of_their_matrix_form": 0.01,
+    "tests/multi_vector_encoder/test_model.py::test_bare_checkpoint_gets_no_expansion": 0.624,
+    "tests/multi_vector_encoder/test_model.py::test_chat_template_receives_task_kwarg": 0.181,
+    "tests/multi_vector_encoder/test_model.py::test_colbert_kd_scores_are_the_block_diagonal_of_the_matrix": 0.011,
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scorers_match_the_maxsim_keyword_surface": 0.029,
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scores_keep_float32_through_delegation": 0.009,
+    "tests/multi_vector_encoder/test_model.py::test_colbert_scoring_callable_query_major": 0.008,
+    "tests/multi_vector_encoder/test_model.py::test_conversion_ignores_prompts_from_sparse_save": 0.269,
+    "tests/multi_vector_encoder/test_model.py::test_convert_dense_sentence_transformer_resets_similarity_to_maxsim": 0.325,
+    "tests/multi_vector_encoder/test_model.py::test_convert_dense_st_with_dense_head_redirects_to_token_level": 0.779,
+    "tests/multi_vector_encoder/test_model.py::test_convert_to_tensor_is_rejected_by_name": 0.162,
+    "tests/multi_vector_encoder/test_model.py::test_default_colbert_attributes": 0.178,
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_default_skiplist_keeps_punctuation": 0.392,
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_skiplist_removes_punctuation": 0.37,
+    "tests/multi_vector_encoder/test_model.py::test_encode_document_varies_with_length": 0.299,
+    "tests/multi_vector_encoder/test_model.py::test_encode_empty_list": 0.227,
+    "tests/multi_vector_encoder/test_model.py::test_encode_forwards_module_kwargs": 0.158,
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_formats": 0.529,
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_ignores_convert_flags": 0.222,
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_returns_feature_dicts": 0.215,
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_none_with_prompt": 0.214,
+    "tests/multi_vector_encoder/test_model.py::test_encode_output_value_rejects_unknown": 0.224,
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_applies_to_raw_output": 0.394,
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_compounds_and_notes_when_module_present": 0.266,
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_note_skipped_for_unpooled_tasks": 0.18,
+    "tests/multi_vector_encoder/test_model.py::test_encode_pooling_skips_queries": 0.486,
+    "tests/multi_vector_encoder/test_model.py::test_encode_query_pads_to_expansion_length": 0.187,
+    "tests/multi_vector_encoder/test_model.py::test_encode_routes_through_module_call": 0.435,
+    "tests/multi_vector_encoder/test_model.py::test_encode_truncate_dim": 2.444,
+    "tests/multi_vector_encoder/test_model.py::test_encode_truncation_with_low_precision_padding": 1.358,
+    "tests/multi_vector_encoder/test_model.py::test_gradient_checkpointing_skips_unsupporting_wrapper": 0.189,
+    "tests/multi_vector_encoder/test_model.py::test_hierarchical_pooling_helper_reduces_token_count": 0.069,
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_defaults_and_overrides": 0.931,
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_does_not_change_forward": 0.227,
+    "tests/multi_vector_encoder/test_model.py::test_init_token_pooling_is_not_saved": 0.913,
+    "tests/multi_vector_encoder/test_model.py::test_init_truncate_dim": 0.633,
+    "tests/multi_vector_encoder/test_model.py::test_init_truncate_dim_save_load": 0.419,
+    "tests/multi_vector_encoder/test_model.py::test_io_nameless_dense_config_defaults_to_token_level": 0.423,
+    "tests/multi_vector_encoder/test_model.py::test_ir_evaluator_rejects_compiled_xtr_scoring": 6.68,
+    "tests/multi_vector_encoder/test_model.py::test_loads_native_retriever_archetype": 5.078,
+    "tests/multi_vector_encoder/test_model.py::test_loads_stanford_colbert_archetype": 0.612,
+    "tests/multi_vector_encoder/test_model.py::test_loads_with_default_modules": 0.153,
+    "tests/multi_vector_encoder/test_model.py::test_mask_keep_only_token_ids_none_is_noop": 0.49,
+    "tests/multi_vector_encoder/test_model.py::test_mask_keep_only_token_ids_restricts_document_mask": 0.283,
+    "tests/multi_vector_encoder/test_model.py::test_mask_repads_flash_attention_flattened_features": 0.461,
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_all_unresolvable_yields_none": 0.406,
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_drops_unresolvable_words": 0.508,
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_keeps_explicit_unk_token": 0.426,
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_tasks_gate": 0.303,
+    "tests/multi_vector_encoder/test_model.py::test_mask_skiplist_tasks_round_trips_through_config": 0.016,
+    "tests/multi_vector_encoder/test_model.py::test_max_length_override_loses_to_expansion_wins_elsewhere": 0.197,
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_basic_shapes": 0.006,
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_document_chunking_matches_unchunked": 0.02,
+    "tests/multi_vector_encoder/test_model.py::test_maxsim_padded_tensor_without_mask_excludes_zero_rows": 0.007,
+    "tests/multi_vector_encoder/test_model.py::test_multi_vector_mask_respects_partial_expansion_positions": 0.006,
+    "tests/multi_vector_encoder/test_model.py::test_native_save_keeps_plain_transformer_unchanged": 0.576,
+    "tests/multi_vector_encoder/test_model.py::test_oversized_truncate_dim": 0.304,
+    "tests/multi_vector_encoder/test_model.py::test_pad_expansion_query_length_conflict_raises": 0.174,
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_composes_pylate_prefix_with_prompts": 144.275,
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_reads_back_supported_similarity": 0.217,
+    "tests/multi_vector_encoder/test_model.py::test_parse_model_config_translates_pylate_expansion": 2.107,
+    "tests/multi_vector_encoder/test_model.py::test_pinned_sentence_level_dense_survives_load": 0.486,
+    "tests/multi_vector_encoder/test_model.py::test_prefix_added_token_repaired_to_single_piece": 0.305,
+    "tests/multi_vector_encoder/test_model.py::test_prompt_length_ignores_query_expansion": 0.176,
+    "tests/multi_vector_encoder/test_model.py::test_pylate_marked_conversion_defaults_punctuation_skiplist": 0.435,
+    "tests/multi_vector_encoder/test_model.py::test_pylate_shape_save_round_trips_to_new_query_expansion": 0.478,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_records_per_position_mask": 0.389,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_rejects_count_key": 0.226,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_requires_length": 0.418,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_requires_mask_or_eos_token": 0.314,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_setter_validates_post_init": 0.19,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_strategy_invalid_value_raises": 0.238,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_token_not_in_vocab_raises": 0.258,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_unknown_key_raises": 0.239,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_with_message_backbone_raises": 0.184,
+    "tests/multi_vector_encoder/test_model.py::test_query_expansion_without_mask_module_warns": 0.509,
+    "tests/multi_vector_encoder/test_model.py::test_resolve_retrieval_model_class_from_peft_config": 0.204,
+    "tests/multi_vector_encoder/test_model.py::test_save_and_load_round_trip": 0.476,
+    "tests/multi_vector_encoder/test_model.py::test_similarity_fn_name_setter_rejects_unsupported": 0.262,
+    "tests/multi_vector_encoder/test_model.py::test_similarity_forwards_scoring_kwargs": 0.301,
+    "tests/multi_vector_encoder/test_model.py::test_similarity_function_enum_has_maxsim": 0.006,
+    "tests/multi_vector_encoder/test_model.py::test_similarity_returns_maxsim": 0.232,
+    "tests/multi_vector_encoder/test_model.py::test_similarity_singular_query": 0.281,
+    "tests/multi_vector_encoder/test_model.py::test_singular_input_unwraps": 0.225,
+    "tests/multi_vector_encoder/test_model.py::test_skiplist_words_set_at_init_and_resolved_on_demand": 0.209,
+    "tests/multi_vector_encoder/test_model.py::test_stanford_colbert_archetype_keeps_caller_prompts": 0.923,
+    "tests/multi_vector_encoder/test_model.py::test_stanford_colbert_archetype_without_metadata_uses_defaults": 0.425,
+    "tests/multi_vector_encoder/test_model.py::test_stanford_metadata_seeds_skiplist_from_mask_punctuation": 0.186,
+    "tests/multi_vector_encoder/test_model.py::test_task_not_forwarded_to_templates_that_ignore_it": 0.17,
+    "tests/multi_vector_encoder/test_model.py::test_user_constructed_model_with_prefix_prompts_round_trips": 0.666,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_kd_scores_gathers_own_document_groups": 0.007,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_chunk_budget_matches_single_matmul": 0.011,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_clamps_topk_to_token_pool": 0.015,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_derives_query_padding_mask": 0.048,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_fully_masked_document_scores_sentinel": 0.007,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_half_precision_accumulates_in_float32": 0.023,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_keeps_retrieved_negative_similarities": 0.008,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_rejects_non_positive_topk": 0.03,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_upcasts_integer_embeddings": 0.022,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scores_without_mask_excludes_zero_pad_rows": 0.005,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_scoring_callable_shape": 0.012,
+    "tests/multi_vector_encoder/test_model.py::test_xtr_z_counts_retrieved_query_tokens": 0.008
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.multi_vector_encoder.scoring.xtr.func.xtr_scores(queries_embeddings,documents_embeddings,queries_mask,documents_mask,top_k,chunk_elements)",
+    "python://sentence-transformers/module/tests.multi_vector_encoder.test_model.func.test_xtr_scores_mixed_bfloat16_and_numpy(chunk_elements)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

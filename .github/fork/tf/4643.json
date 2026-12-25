@@ -1,0 +1,342 @@
+{
+  "tests": {
+    "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_ward_inherits_model_default_kernels": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_loaded_backbone_kernels_are_refreshed_after_device_placement": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_model_enables_default_cuda_providers": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_missing_ward_build_computes_reference_distances_on_cpu": [
+      "skipped when recorded"
+    ],
+    "tests/test_kernels.py::test_scorer_and_pooler_select_for_actual_input_device": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_audio_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_multimodal_dict_unwraps_video_decoder": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_backend_code_revision": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_weights_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_torchao_quantized_cpu_cuda_round_trip": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_load_gpu_offload_map_for_each_model_family": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_single_device_map_ignores_encode_device_until_explicit_move": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_mixed_gpu_offload_map_with_auxiliary_dense": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_encode_aligns_appended_dense_module": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_aligns_auxiliary_modules_to_backbone": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model.py::test_device_map_ignored_for_prebuilt_modules": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::test_hash_asset_distinguishes_real_same_shape_videos": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_target_device_backwards_compat": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_formatted_pairs": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_with_chat_template": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_with_identity_activation": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::test_qwen3_reranker_original_without_prompt": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_pretrained_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_matches_colpali_engine": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_with_torch_dtype": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_encode_fp16": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_multiple_adapters": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_model.py::test_load_adapter_with_revision": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/test_train_stsb.py::test_train_nli": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSavePredictExampleAssets::test_audio_dict_saved_as_wav": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestSetMultimodalPredictExampleVideo::test_video_column_detected": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_model_card.py::TestComputeDatasetMetricsVideo::test_video_decoder_column_stats": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/test_model.py::TestKeepInFP32Modules::test_saved_selection_survives_backend_export": [
+      "skipped when recorded"
+    ],
+    "tests/sparse_encoder/test_train_stsb.py::test_train_stsb": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_backend.py::test_static_openvino_quantization_config": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_hard_negatives.py::test_multi_process": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_retrieval.py::test_community_detection_gpu_support": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_queries_to_the_documents_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_numpy_documents_follow_the_queries_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_moves_masks_onto_the_scoring_device": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_is_a_pure_compute_knob": [
+      "skipped when recorded"
+    ],
+    "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
+      "skipped when recorded"
+    ],
+    "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_sample_value_str_decoder_digest_is_stable_across_accesses": [
+      "skipped when recorded"
+    ],
+    "tests/cross_encoder/losses/test_cached_multiple_negatives_ranking.py::test_cached_ce_mnrl_replays_dropout_on_cuda": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_custom_dataset_id": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
+      "skipped when recorded"
+    ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
+      "skipped when recorded"
+    ],
+    "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
+      "skipped when recorded"
+    ],
+    "tests/base/test_modality.py::TestParseInputs::test_mixed_batch_preserves_chat_and_pair_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestBatchToMessage::test_video_frames_stay_one_content_item": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestBatchToMessage::test_text_and_image_collections_preserve_content_order": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestBatchToMessage::test_multiple_videos_and_frame_list_preserve_sample_boundaries": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestBatchToMessage::test_explicit_text_pair_keeps_pair_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestBatchToMessage::test_two_element_text_still_routed_to_pair": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_compound_modality_preserves_user_order_in_both_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_media_collection_matches_single_input_content": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_structured_same_modality": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_structured_cross_modality": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_flat_format": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_text_text_pair": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_compound_modality_expanded": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_single_key_dict_in_pair_unwraps": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestParseInputsPairs::test_non_text_pairs_become_message": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestParseInputsPairs::test_image_image_pairs": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestParseInputsPairs::test_array_text_pairs": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestParseInputsPairs::test_mixed_text_and_non_text_pairs_all_get_query_document_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_detection": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_transformed_content_still_counts_as_rendered": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_covers_structured_message_format": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_uses_the_render_kwargs": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_failure_names_the_half_that_is_dropped": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_is_rendered_lazily": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_reruns_after_a_rejected_template_is_replaced": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_reruns_after_a_named_template_is_edited_in_place": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairRolesFailure::test_failure_distinguishes_an_empty_render_from_a_raise": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestHasPairRoles::test_covers_non_text_pairs": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_replacing_a_rejected_chat_template_takes_effect": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_preprocess_raises_on_non_text_pair_without_pair_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_chat_template_without_pair_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_mixed_batch_containing_a_pair": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_with_pair_roles": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_that_only_echoes_the_role": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model.py::test_probe_uses_the_configured_chat_template_kwargs": [
+      "covers pair_to_messages"
+    ],
+    "tests/cross_encoder/test_model_card.py::TestGenerateUsageSnippetCrossEncoder::test_cross_encoder_multimodal_run_usage_snippet": [
+      "covers pair_to_messages"
+    ],
+    "tests/base/test_modality.py::TestPairToMessages::test_media_urls_respect_supported_modalities": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 2393,
+  "time": {
+    "timed_tests": 2296,
+    "all_s": 2116.879,
+    "selected_timed": 36,
+    "selected_s": 2.337
+  },
+  "durations": {
+    "tests/base/test_modality.py::TestBatchToMessage::test_explicit_text_pair_keeps_pair_roles": 0.008,
+    "tests/base/test_modality.py::TestBatchToMessage::test_multiple_videos_and_frame_list_preserve_sample_boundaries": 0.049,
+    "tests/base/test_modality.py::TestBatchToMessage::test_text_and_image_collections_preserve_content_order": 0.064,
+    "tests/base/test_modality.py::TestBatchToMessage::test_two_element_text_still_routed_to_pair": 0.003,
+    "tests/base/test_modality.py::TestBatchToMessage::test_video_frames_stay_one_content_item": 0.085,
+    "tests/base/test_modality.py::TestHasPairRoles::test_covers_non_text_pairs": 0.005,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_detection": 0.47,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_failure_distinguishes_an_empty_render_from_a_raise": 0.015,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_failure_names_the_half_that_is_dropped": 0.012,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_covers_structured_message_format": 0.012,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_is_rendered_lazily": 0.006,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_reruns_after_a_named_template_is_edited_in_place": 0.011,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_reruns_after_a_rejected_template_is_replaced": 0.011,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_probe_uses_the_render_kwargs": 0.02,
+    "tests/base/test_modality.py::TestPairRolesFailure::test_transformed_content_still_counts_as_rendered": 0.067,
+    "tests/base/test_modality.py::TestPairToMessages::test_compound_modality_expanded": 0.004,
+    "tests/base/test_modality.py::TestPairToMessages::test_compound_modality_preserves_user_order_in_both_roles": 0.006,
+    "tests/base/test_modality.py::TestPairToMessages::test_flat_format": 0.004,
+    "tests/base/test_modality.py::TestPairToMessages::test_media_collection_matches_single_input_content": 0.084,
+    "tests/base/test_modality.py::TestPairToMessages::test_single_key_dict_in_pair_unwraps": 0.004,
+    "tests/base/test_modality.py::TestPairToMessages::test_structured_cross_modality": 0.005,
+    "tests/base/test_modality.py::TestPairToMessages::test_structured_same_modality": 0.005,
+    "tests/base/test_modality.py::TestPairToMessages::test_text_text_pair": 0.004,
+    "tests/base/test_modality.py::TestParseInputs::test_mixed_batch_preserves_chat_and_pair_roles": 0.008,
+    "tests/base/test_modality.py::TestParseInputsPairs::test_array_text_pairs": 0.005,
+    "tests/base/test_modality.py::TestParseInputsPairs::test_image_image_pairs": 0.004,
+    "tests/base/test_modality.py::TestParseInputsPairs::test_mixed_text_and_non_text_pairs_all_get_query_document_roles": 0.004,
+    "tests/base/test_modality.py::TestParseInputsPairs::test_non_text_pairs_become_message": 0.004,
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_that_only_echoes_the_role": 0.157,
+    "tests/cross_encoder/test_model.py::test_predict_applies_chat_template_with_pair_roles": 0.153,
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_chat_template_without_pair_roles": 0.154,
+    "tests/cross_encoder/test_model.py::test_predict_raises_on_mixed_batch_containing_a_pair": 0.173,
+    "tests/cross_encoder/test_model.py::test_preprocess_raises_on_non_text_pair_without_pair_roles": 0.15,
+    "tests/cross_encoder/test_model.py::test_probe_uses_the_configured_chat_template_kwargs": 0.207,
+    "tests/cross_encoder/test_model.py::test_replacing_a_rejected_chat_template_takes_effect": 0.213,
+    "tests/cross_encoder/test_model_card.py::TestGenerateUsageSnippetCrossEncoder::test_cross_encoder_multimodal_run_usage_snippet": 0.151
+  },
+  "run_all_reason": null,
+  "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
+  "changed": [
+    "python://sentence-transformers/module/sentence_transformers.base.modality.class.inputformatter.method.pair_to_messages(self,pair)",
+    "python://sentence-transformers/module/tests.base.test_modality.class.testpairtomessages.method.test_media_urls_respect_supported_modalities(self)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}
