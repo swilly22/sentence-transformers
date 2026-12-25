@@ -8,6 +8,7 @@ on:
   push:
     branches:
       - main
+      - tia-base
   workflow_dispatch:
 
 env:
@@ -28,7 +29,7 @@ jobs:
       contents: read
       actions: write  # keeps the recording in the Actions cache, replacing the previous entry
     name: Record test coverage
-    if: github.repository == 'huggingface/sentence-transformers' && vars.TEST_IMPACT != 'off'
+    if: github.repository == 'swilly22/sentence-transformers' && vars.TEST_IMPACT != 'off'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
