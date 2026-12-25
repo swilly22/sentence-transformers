@@ -8,6 +8,7 @@ on:
   pull_request:
     branches:
       - main
+      - tia-base  # FORK ONLY
       - "*-release"
   workflow_dispatch:
 
