@@ -69,5 +69,5 @@ jobs:
 
       - name: Run unit tests
         run: |
-        ${{ inputs.prep }}
-        python -m pytest --durations 20 -sv ${{ inputs.paths }} ${{ inputs.args }}
+          ${{ inputs.prep }}
+          python -m pytest --durations 20 -sv ${{ inputs.paths }} ${{ inputs.args }}
