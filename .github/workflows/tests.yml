@@ -8,6 +8,7 @@ on:
   pull_request:
     branches:
       - main
+      - verify  # FORK ONLY
       - "*-release"
   workflow_dispatch:
 
@@ -56,6 +57,7 @@ jobs:
         with:
           auryn-version: 1.9.9
           comment: false
+          graph: st-verify  # FORK ONLY
 
       - name: Upload the selection
         if: steps.auryn.outputs.pytest-plugin-dir != ''
@@ -77,6 +79,7 @@ jobs:
         python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
         os: [ubuntu-latest, windows-latest]
       fail-fast: false
+      max-parallel: 4  # FORK ONLY
     runs-on: ${{ matrix.os }}
     steps:
       - name: Remove unnecessary files
