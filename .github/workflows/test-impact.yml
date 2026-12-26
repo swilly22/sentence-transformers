@@ -70,9 +70,9 @@ jobs:
       - name: Record test coverage
         uses: FalkorDB/auryn-test-impact@a0f37fbd67ea97aae5ff4a347f7bccd04b30a547  # v1.11.0
         with:
-          auryn-version: 1.9.8
+          auryn-version: 1.9.9
           runners: pytest
-          graph: st-198  # FORK ONLY: fresh graph for 1.9.8
+          graph: st-199  # FORK ONLY: fresh graph for 1.9.9
 
       - name: FORK ONLY keep the graph as an artifact (the cache can evict it)
         if: always()
