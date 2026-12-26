@@ -52,6 +52,12 @@
     "tests/base/evaluation/test_misc.py::test_csv_append": [
       "tests/base/evaluation/test_misc.py:59 outside any function"
     ],
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers __init__",
+      "covers __init__",
+      "covers __init__"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -196,6 +202,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -214,14 +223,26 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
       "skipped when recorded"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "covers __init__",
+      "covers __init__",
+      "covers __init__"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "covers __init__",
+      "covers __init__",
+      "covers __init__"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers __init__",
+      "covers __init__",
+      "covers __init__"
     ],
     "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_distance_metrics_direction": [
       "covers __init__"
@@ -312,50 +333,53 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
-    "selected_timed": 38,
-    "selected_s": 37.41
+    "timed_tests": 2295,
+    "all_s": 2613.548,
+    "selected_timed": 41,
+    "selected_s": 403.729
   },
   "durations": {
-    "tests/base/evaluation/test_misc.py::test_csv_append": 0.02,
-    "tests/base/evaluation/test_misc.py::test_csv_headers_follow_output_file": 8.386,
-    "tests/base/evaluation/test_misc.py::test_evaluate_extends_metrics_before_output": 3.382,
-    "tests/base/evaluation/test_misc.py::test_evaluator_reuse": 6.64,
-    "tests/base/evaluation/test_misc.py::test_ir_accepts_main_scorer_in_explicit_mapping": 2.192,
-    "tests/base/evaluation/test_misc.py::test_ir_rejects_missing_main_scorer": 0.449,
-    "tests/base/evaluation/test_misc.py::test_main_similarity_is_evaluated": 7.001,
-    "tests/base/evaluation/test_misc.py::test_main_similarity_selection": 0.168,
-    "tests/base/evaluation/test_misc.py::test_nano_stores_complete_aggregates": 3.924,
-    "tests/base/evaluation/test_misc.py::test_unknown_similarity_is_rejected": 0.076,
-    "tests/base/evaluation/test_misc.py::test_unsupported_main_similarity_is_rejected": 0.031,
-    "tests/base/test_model_card.py::TestTryToSetIrModelFromEvaluators::test_ir_evaluator_sets_ir_model": 0.04,
-    "tests/base/test_model_card.py::TestTryToSetIrModelFromEvaluators::test_non_ir_evaluator_does_not_set_ir_model": 0.01,
-    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator": 0.201,
-    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_config_dict_margin": 0.005,
-    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_rejects_dense_margin_keys": 0.007,
-    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_token_pooling_and_truncate_dim": 0.435,
-    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_writes_csv_rows": 0.202,
-    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_csv_columns_are_aligned": 0.277,
-    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_distance_metrics_direction": 0.066,
-    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_multiple_similarity_fn_names": 0.498,
-    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_binary_classification_accepts_binary_label_types": 0.035,
-    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_binary_classification_rejects_invalid_inputs": 0.042,
-    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_precisions": 1.033,
-    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_shared_quantization_ranges": 0.042,
-    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_rejects_invalid_inputs": 0.03,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_TripletEvaluator": 0.33,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_config_dict_margin": 0.009,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_main_similarity_function_is_evaluated": 0.298,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_rejects_unknown_margin_keys": 0.007,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_rejects_unknown_similarity_fn_names": 0.006,
-    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_rejects_invalid_inputs": 0.081,
-    "tests/sentence_transformer/test_trainer.py::test_old_fit_with_embedding_similarity_evaluator_saves_best_model": 0.307,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_no_eval_dataset_with_eval_strategy": 0.529,
-    "tests/sparse_encoder/evaluation/test_binary_classification_evaluator.py::test_binary_classification_evaluator_csv_columns_are_aligned": 0.261,
-    "tests/sparse_encoder/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_csv_columns_are_aligned": 0.201,
-    "tests/sparse_encoder/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_csv_columns_are_aligned": 0.185,
-    "tests/sparse_encoder/evaluation/test_triplet_evaluator.py::test_triplet_sparsity_uses_explicit_roles": 0.004
+    "tests/base/evaluation/test_misc.py::test_csv_append": 0.025,
+    "tests/base/evaluation/test_misc.py::test_csv_headers_follow_output_file": 16.198,
+    "tests/base/evaluation/test_misc.py::test_evaluate_extends_metrics_before_output": 4.545,
+    "tests/base/evaluation/test_misc.py::test_evaluator_reuse": 6.864,
+    "tests/base/evaluation/test_misc.py::test_ir_accepts_main_scorer_in_explicit_mapping": 3.817,
+    "tests/base/evaluation/test_misc.py::test_ir_rejects_missing_main_scorer": 1.144,
+    "tests/base/evaluation/test_misc.py::test_main_similarity_is_evaluated": 13.16,
+    "tests/base/evaluation/test_misc.py::test_main_similarity_selection": 0.241,
+    "tests/base/evaluation/test_misc.py::test_nano_stores_complete_aggregates": 6.822,
+    "tests/base/evaluation/test_misc.py::test_unknown_similarity_is_rejected": 0.085,
+    "tests/base/evaluation/test_misc.py::test_unsupported_main_similarity_is_rejected": 0.041,
+    "tests/base/test_model_card.py::TestTryToSetIrModelFromEvaluators::test_ir_evaluator_sets_ir_model": 0.092,
+    "tests/base/test_model_card.py::TestTryToSetIrModelFromEvaluators::test_non_ir_evaluator_does_not_set_ir_model": 0.028,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 106.785,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator": 0.463,
+    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_config_dict_margin": 0.01,
+    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_rejects_dense_margin_keys": 0.011,
+    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_token_pooling_and_truncate_dim": 0.389,
+    "tests/multi_vector_encoder/evaluation/test_triplet.py::test_triplet_evaluator_writes_csv_rows": 0.319,
+    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_csv_columns_are_aligned": 0.349,
+    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_distance_metrics_direction": 0.122,
+    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_BinaryClassificationEvaluator_multiple_similarity_fn_names": 0.687,
+    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_binary_classification_accepts_binary_label_types": 0.049,
+    "tests/sentence_transformer/evaluation/test_binary_classification_evaluator.py::test_binary_classification_rejects_invalid_inputs": 0.057,
+    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_precisions": 1.102,
+    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_shared_quantization_ranges": 0.054,
+    "tests/sentence_transformer/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_rejects_invalid_inputs": 0.042,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_TripletEvaluator": 1.299,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_config_dict_margin": 0.016,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_main_similarity_function_is_evaluated": 0.441,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_rejects_unknown_margin_keys": 0.021,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_rejects_unknown_similarity_fn_names": 0.023,
+    "tests/sentence_transformer/evaluation/test_triplet_evaluator.py::test_triplet_rejects_invalid_inputs": 0.183,
+    "tests/sentence_transformer/test_trainer.py::test_old_fit_with_embedding_similarity_evaluator_saves_best_model": 0.346,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_no_eval_dataset_with_eval_strategy": 0.731,
+    "tests/sparse_encoder/evaluation/test_binary_classification_evaluator.py::test_binary_classification_evaluator_csv_columns_are_aligned": 0.303,
+    "tests/sparse_encoder/evaluation/test_embedding_similarity_evaluator.py::test_embedding_similarity_evaluator_csv_columns_are_aligned": 0.237,
+    "tests/sparse_encoder/evaluation/test_triplet_evaluator.py::test_triplet_evaluator_csv_columns_are_aligned": 0.228,
+    "tests/sparse_encoder/evaluation/test_triplet_evaluator.py::test_triplet_sparsity_uses_explicit_roles": 0.006
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

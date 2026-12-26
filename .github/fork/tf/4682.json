@@ -79,6 +79,9 @@
       "covers __init__",
       "covers __call__"
     ],
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -223,6 +226,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -239,9 +245,6 @@
       "skipped when recorded"
     ],
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
-      "skipped when recorded"
-    ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
@@ -263,27 +266,27 @@
   ],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
+    "timed_tests": 2295,
+    "all_s": 2613.548,
     "selected_timed": 15,
-    "selected_s": 0.764
+    "selected_s": 1.167
   },
   "durations": {
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_complementary_retrievers": 0.023,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_csv_output_has_one_line_per_row": 0.065,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_empty_or_single_document_ranking": 0.032,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_missing_positives": 0.082,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_primary_metric_is_prefixed_and_present_with_name": 0.035,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_primary_metric_is_present_without_name": 0.033,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_only_scores_retrievers_that_returned_a_document": 0.028,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_rejects_invalid_weights": 0.055,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_ties_average_metrics": 0.131,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_ties_preserve_dense_then_sparse_input_order": 0.018,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_weighted_overlap": 0.067,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_weights": 0.108,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_tied_scores": 0.026,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_top_100_with_missing_positives": 0.023,
-    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_zero_cutoff": 0.038
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_complementary_retrievers": 0.031,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_csv_output_has_one_line_per_row": 0.096,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_empty_or_single_document_ranking": 0.043,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_missing_positives": 0.135,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_primary_metric_is_prefixed_and_present_with_name": 0.053,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_primary_metric_is_present_without_name": 0.052,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_only_scores_retrievers_that_returned_a_document": 0.056,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_rejects_invalid_weights": 0.08,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_ties_average_metrics": 0.185,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_ties_preserve_dense_then_sparse_input_order": 0.026,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_weighted_overlap": 0.098,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_rrf_weights": 0.198,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_tied_scores": 0.035,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_top_100_with_missing_positives": 0.031,
+    "tests/sparse_encoder/test_reciprocal_rank_fusion.py::test_zero_cutoff": 0.048
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

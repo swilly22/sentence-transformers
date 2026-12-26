@@ -153,12 +153,16 @@
       "tests/util/test_retrieval.py:383 outside any function",
       "skipped when recorded"
     ],
-    "tests/util/test_retrieval.py::test_paraphrase_mining": [
-      "tests/util/test_retrieval.py:383 outside any function"
-    ],
     "tests/util/test_retrieval.py::test_community_detection_float16_below_threshold": [
       "tests/util/test_retrieval.py:383 outside any function",
       "new test"
+    ],
+    "tests/util/test_retrieval.py::test_paraphrase_mining": [
+      "tests/util/test_retrieval.py:383 outside any function"
+    ],
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers community_detection"
     ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
@@ -301,6 +305,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -319,49 +326,81 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
       "skipped when recorded"
+    ],
+    "tests/base/test_distributed_evaluation.py::test_distributed_evaluator_inference": [
+      "covers community_detection"
+    ],
+    "tests/base/test_gradcache_distributed.py::test_gradcache_ddp": [
+      "covers community_detection"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "covers community_detection"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "covers community_detection"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers community_detection"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_matches_single_process": [
+      "covers community_detection"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_default_token_pooling": [
+      "covers community_detection"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_output_value_none": [
+      "covers community_detection"
+    ],
+    "tests/sentence_transformer/test_multi_process.py::test_multi_process_worker_reports_encode_failure": [
+      "covers community_detection"
     ]
   },
   "run_all": [],
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
-    "selected_timed": 23,
-    "selected_s": 3.053
+    "timed_tests": 2295,
+    "all_s": 2613.548,
+    "selected_timed": 31,
+    "selected_s": 1116.143
   },
   "durations": {
-    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": 0.023,
-    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": 0.008,
-    "tests/util/test_retrieval.py::test_community_detection_empty_input": 0.01,
-    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": 0.013,
-    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": 0.116,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": 0.006,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": 0.007,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": 0.025,
-    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": 0.008,
-    "tests/util/test_retrieval.py::test_community_detection_numpy_input": 0.005,
-    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": 0.007,
-    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": 0.012,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": 0.303,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": 0.019,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": 0.015,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": 0.026,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": 0.116,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": 1.621,
-    "tests/util/test_retrieval.py::test_semantic_search": 0.055,
-    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": 0.404,
-    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": 0.024,
-    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": 0.022,
-    "tests/util/test_retrieval.py::test_semantic_search_input_formats": 0.208
+    "tests/base/test_gradcache_distributed.py::test_gradcache_ddp": 166.43,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 106.785,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_default_token_pooling": 84.564,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_matches_single_process": 348.012,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_output_value_none": 82.725,
+    "tests/sentence_transformer/test_multi_process.py::test_multi_process_worker_reports_encode_failure": 84.863,
+    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": 0.042,
+    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_empty_input": 0.018,
+    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": 0.015,
+    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": 0.122,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": 0.009,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": 0.036,
+    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": 0.012,
+    "tests/util/test_retrieval.py::test_community_detection_numpy_input": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": 0.009,
+    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": 0.01,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": 0.652,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": 0.009,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": 0.062,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": 0.056,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": 0.376,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": 3.584,
+    "tests/util/test_retrieval.py::test_semantic_search": 0.085,
+    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": 0.918,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": 0.031,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": 0.027,
+    "tests/util/test_retrieval.py::test_semantic_search_input_formats": 0.267
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

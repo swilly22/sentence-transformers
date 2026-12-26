@@ -1,5 +1,9 @@
 {
   "tests": {
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers evaluate"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -144,6 +148,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -162,14 +169,20 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
       "skipped when recorded"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "covers evaluate"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "covers evaluate"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers evaluate"
     ],
     "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_ParaphraseMiningEvaluator": [
       "covers evaluate"
@@ -197,18 +210,21 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
-    "selected_timed": 6,
-    "selected_s": 0.392
+    "timed_tests": 2295,
+    "all_s": 2613.548,
+    "selected_timed": 9,
+    "selected_s": 344.091
   },
   "durations": {
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_ParaphraseMiningEvaluator": 0.186,
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_ParaphraseMiningEvaluator_uses_model_similarity": 0.068,
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_duplicates_dict_accepts_plain_dict": 0.028,
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_mixed_score_groups_match_threshold_metrics": 0.058,
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_model_can_be_pickled_for_workers_after_paraphrase_evaluation": 0.012,
-    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_tied_scores_have_attainable_metrics": 0.04
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 106.785,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_ParaphraseMiningEvaluator": 0.558,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_ParaphraseMiningEvaluator_uses_model_similarity": 0.099,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_duplicates_dict_accepts_plain_dict": 0.039,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_mixed_score_groups_match_threshold_metrics": 0.083,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_model_can_be_pickled_for_workers_after_paraphrase_evaluation": 0.018,
+    "tests/sentence_transformer/evaluation/test_paraphrase_mining_evaluator.py::test_tied_scores_have_attainable_metrics": 0.115
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

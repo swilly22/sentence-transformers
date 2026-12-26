@@ -1,5 +1,10 @@
 {
   "tests": {
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_and_values": [
+      "tests/multi_vector_encoder/test_interpretability.py:19 outside any function",
+      "covers maxsim_similarity_map",
+      "changed test"
+    ],
     "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_with_image_mask": [
       "tests/multi_vector_encoder/test_interpretability.py:19 outside any function",
       "covers maxsim_similarity_map"
@@ -76,10 +81,8 @@
     "tests/multi_vector_encoder/test_interpretability.py::test_real_query_token_slice_with_query_expansion": [
       "tests/multi_vector_encoder/test_interpretability.py:19 outside any function"
     ],
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_and_values": [
-      "tests/multi_vector_encoder/test_interpretability.py:19 outside any function",
-      "covers maxsim_similarity_map",
-      "changed test"
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run"
     ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
@@ -222,6 +225,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -240,9 +246,6 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
@@ -254,34 +257,34 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
+    "timed_tests": 2295,
+    "all_s": 2613.548,
     "selected_timed": 22,
-    "selected_s": 1.311
+    "selected_s": 2.311
   },
   "durations": {
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_idefics3_raises_not_implemented": 0.011,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_non_square_seq_length_raises": 0.007,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_output_plugs_into_similarity_map": 0.051,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_idefics3_raises_not_implemented": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_non_square_seq_length_raises": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_output_plugs_into_similarity_map": 0.018,
     "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_paligemma_fixed_grid": 0.018,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_dynamic_grid": 0.294,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_respects_pixel_budget": 0.251,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_text_only_model_raises": 0.015,
-    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_unknown_family_raises": 0.015,
-    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_amax_returns_single_image": 0.006,
-    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_invalid_raises": 0.007,
-    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_none_returns_list": 0.008,
-    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregated_returns_single_image": 0.007,
-    "tests/multi_vector_encoder/test_interpretability.py::test_real_query_token_slice_with_query_expansion": 0.193,
-    "tests/multi_vector_encoder/test_interpretability.py::test_real_query_token_slice_with_query_prompt": 0.375,
-    "tests/multi_vector_encoder/test_interpretability.py::test_render_normalization_range_changes_colour_mapping": 0.006,
-    "tests/multi_vector_encoder/test_interpretability.py::test_render_rejects_non_2d_input": 0.006,
-    "tests/multi_vector_encoder/test_interpretability.py::test_render_similarity_map_returns_rgba_image": 0.007,
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_normalize_per_token": 0.007,
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_rectangular_grid_row_major": 0.005,
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_and_values": 0.008,
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_mismatch_raises": 0.006,
-    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_with_image_mask": 0.008
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_dynamic_grid": 0.445,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_qwen_respects_pixel_budget": 0.29,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_text_only_model_raises": 0.01,
+    "tests/multi_vector_encoder/test_interpretability.py::test_get_n_patches_unknown_family_raises": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_amax_returns_single_image": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_invalid_raises": 0.008,
+    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregate_none_returns_list": 0.01,
+    "tests/multi_vector_encoder/test_interpretability.py::test_heatmap_aggregated_returns_single_image": 0.008,
+    "tests/multi_vector_encoder/test_interpretability.py::test_real_query_token_slice_with_query_expansion": 0.429,
+    "tests/multi_vector_encoder/test_interpretability.py::test_real_query_token_slice_with_query_prompt": 0.945,
+    "tests/multi_vector_encoder/test_interpretability.py::test_render_normalization_range_changes_colour_mapping": 0.012,
+    "tests/multi_vector_encoder/test_interpretability.py::test_render_rejects_non_2d_input": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_render_similarity_map_returns_rgba_image": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_normalize_per_token": 0.025,
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_rectangular_grid_row_major": 0.009,
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_and_values": 0.011,
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_shape_mismatch_raises": 0.008,
+    "tests/multi_vector_encoder/test_interpretability.py::test_similarity_map_with_image_mask": 0.011
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

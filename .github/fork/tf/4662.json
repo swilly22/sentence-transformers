@@ -1,5 +1,11 @@
 {
   "tests": {
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_empty_batch": [
+      "tests/sparse_encoder/test_search_engines.py:183 outside any function",
+      "covers semantic_search_qdrant",
+      "reaches _sparse_coo_batch over CALLS",
+      "changed test"
+    ],
     "tests/sparse_encoder/test_search_engines.py::test_seismic_query_without_matches": [
       "tests/sparse_encoder/test_search_engines.py:183 outside any function",
       "covers semantic_search_seismic",
@@ -58,12 +64,6 @@
       "covers __init__",
       "covers stub_search_clients",
       "reaches _decoded_batch over CALLS"
-    ],
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_empty_batch": [
-      "tests/sparse_encoder/test_search_engines.py:183 outside any function",
-      "covers semantic_search_qdrant",
-      "reaches _sparse_coo_batch over CALLS",
-      "changed test"
     ],
     "tests/util/test_quantization.py::test_binary_quantize_non_multiple_of_8_does_not_raise": [
       "tests/util/test_quantization.py:268 outside any function"
@@ -286,6 +286,14 @@
     "tests/util/test_retrieval.py::test_community_detection_mixed_community_sizes": [
       "tests/util/test_retrieval.py:73 outside any function"
     ],
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -430,6 +438,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -448,14 +459,74 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
       "skipped when recorded"
+    ],
+    "tests/base/test_distributed_evaluation.py::test_distributed_evaluator_inference": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/base/test_gradcache_distributed.py::test_gradcache_ddp": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_matches_single_process": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_default_token_pooling": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_output_value_none": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
+    ],
+    "tests/sentence_transformer/test_multi_process.py::test_multi_process_worker_reports_encode_failure": [
+      "covers semantic_search_faiss",
+      "covers semantic_search_usearch",
+      "covers semantic_search",
+      "reaches _as_embedding_batch over CALLS",
+      "reaches _as_embedding_batch over CALLS"
     ],
     "tests/sparse_encoder/test_search_engines.py::test_seismic_single_embeddings": [
       "new test"
@@ -480,78 +551,86 @@
   "uncovered": [],
   "known_tests": 2391,
   "time": {
-    "timed_tests": 2294,
-    "all_s": 2116.857,
-    "selected_timed": 66,
-    "selected_s": 5.052
+    "timed_tests": 2293,
+    "all_s": 2613.516,
+    "selected_timed": 74,
+    "selected_s": 1118.87
   },
   "durations": {
-    "tests/sparse_encoder/test_search_engines.py::test_elasticsearch_client_cloud_id": 0.014,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_batch_of_queries": 0.014,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_client_kwargs": 0.037,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_empty_batch": 0.007,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_invalid_query_batch_size": 0.007,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_single_query_searches_same_vector_as_batch_of_one": 0.007,
-    "tests/sparse_encoder/test_search_engines.py::test_qdrant_uploads_sparse_values": 0.016,
-    "tests/sparse_encoder/test_search_engines.py::test_search_client_hosts": 0.06,
-    "tests/sparse_encoder/test_search_engines.py::test_seismic_all_queries_without_matches": 0.006,
-    "tests/sparse_encoder/test_search_engines.py::test_seismic_orders_results_by_query": 0.006,
-    "tests/sparse_encoder/test_search_engines.py::test_seismic_query_without_matches": 0.006,
-    "tests/util/test_quantization.py::test_binary_quantize_keeps_leading_dims": 0.056,
-    "tests/util/test_quantization.py::test_binary_quantize_multiple_of_8_shape": 0.041,
-    "tests/util/test_quantization.py::test_binary_quantize_non_multiple_of_8_does_not_raise": 0.059,
-    "tests/util/test_quantization.py::test_binary_quantize_row_independence": 0.013,
-    "tests/util/test_quantization.py::test_quantize_bfloat16_tensors": 0.1,
-    "tests/util/test_quantization.py::test_quantize_clips_out_of_range_values": 0.059,
+    "tests/base/test_gradcache_distributed.py::test_gradcache_ddp": 166.43,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 106.785,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_default_token_pooling": 84.564,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_matches_single_process": 348.012,
+    "tests/multi_vector_encoder/test_multi_process.py::test_multi_process_output_value_none": 82.725,
+    "tests/sentence_transformer/test_multi_process.py::test_multi_process_worker_reports_encode_failure": 84.863,
+    "tests/sparse_encoder/test_search_engines.py::test_elasticsearch_client_cloud_id": 0.022,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_batch_of_queries": 0.02,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_client_kwargs": 0.074,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_empty_batch": 0.01,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_invalid_query_batch_size": 0.01,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_single_query_searches_same_vector_as_batch_of_one": 0.013,
+    "tests/sparse_encoder/test_search_engines.py::test_qdrant_uploads_sparse_values": 0.022,
+    "tests/sparse_encoder/test_search_engines.py::test_search_client_hosts": 0.072,
+    "tests/sparse_encoder/test_search_engines.py::test_seismic_all_queries_without_matches": 0.009,
+    "tests/sparse_encoder/test_search_engines.py::test_seismic_orders_results_by_query": 0.008,
+    "tests/sparse_encoder/test_search_engines.py::test_seismic_query_without_matches": 0.009,
+    "tests/util/test_quantization.py::test_binary_quantize_keeps_leading_dims": 0.062,
+    "tests/util/test_quantization.py::test_binary_quantize_multiple_of_8_shape": 0.06,
+    "tests/util/test_quantization.py::test_binary_quantize_non_multiple_of_8_does_not_raise": 0.056,
+    "tests/util/test_quantization.py::test_binary_quantize_row_independence": 0.018,
+    "tests/util/test_quantization.py::test_quantize_bfloat16_tensors": 0.244,
+    "tests/util/test_quantization.py::test_quantize_clips_out_of_range_values": 0.081,
     "tests/util/test_quantization.py::test_quantize_empty_list_returns_empty_list": 0.009,
-    "tests/util/test_quantization.py::test_quantize_multi_vector_calibrates_once": 0.116,
-    "tests/util/test_quantization.py::test_quantize_multi_vector_handles_empty_matrices": 0.008,
-    "tests/util/test_quantization.py::test_scalar_quantize_float16_multi_vector_shared_ranges": 0.014,
-    "tests/util/test_quantization.py::test_scalar_quantize_float16_tensor": 0.008,
-    "tests/util/test_quantization.py::test_scalar_quantize_float16_uses_float32_arithmetic": 0.097,
-    "tests/util/test_quantization.py::test_scalar_quantize_preserves_bucket_edges_on_read_only_input": 0.045,
-    "tests/util/test_quantization.py::test_scalar_quantize_single_embedding_without_calibration_raises": 0.044,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_drops_padded_indices": 0.055,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_empty_corpus": 0.015,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_preserves_inner_product_metric": 0.043,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_rejects_unsupported_precision": 0.016,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_rescores_non_byte_aligned_embeddings": 0.007,
-    "tests/util/test_quantization.py::test_semantic_search_faiss_returns_top_k_when_corpus_is_large_enough": 0.017,
-    "tests/util/test_quantization.py::test_semantic_search_rescores_integer_query_embeddings": 0.273,
-    "tests/util/test_quantization.py::test_semantic_search_scalar_rescoring_float16_calibration": 0.067,
-    "tests/util/test_quantization.py::test_semantic_search_scalar_rescoring_restores_calibration": 0.241,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_binary_matches_ubinary": 0.013,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_drops_padded_indices": 0.115,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_empty_corpus": 0.013,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_float_index_preserves_native_scores": 0.099,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_preserves_large_keys": 0.018,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_rescores_non_byte_aligned_embeddings": 0.077,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_returns_top_k_when_corpus_is_large_enough": 0.034,
+    "tests/util/test_quantization.py::test_quantize_multi_vector_calibrates_once": 0.156,
+    "tests/util/test_quantization.py::test_quantize_multi_vector_handles_empty_matrices": 0.01,
+    "tests/util/test_quantization.py::test_scalar_quantize_float16_multi_vector_shared_ranges": 0.022,
+    "tests/util/test_quantization.py::test_scalar_quantize_float16_tensor": 0.01,
+    "tests/util/test_quantization.py::test_scalar_quantize_float16_uses_float32_arithmetic": 0.125,
+    "tests/util/test_quantization.py::test_scalar_quantize_preserves_bucket_edges_on_read_only_input": 0.059,
+    "tests/util/test_quantization.py::test_scalar_quantize_single_embedding_without_calibration_raises": 0.058,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_drops_padded_indices": 0.042,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_empty_corpus": 0.016,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_preserves_inner_product_metric": 0.09,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_rejects_unsupported_precision": 0.075,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_rescores_non_byte_aligned_embeddings": 0.008,
+    "tests/util/test_quantization.py::test_semantic_search_faiss_returns_top_k_when_corpus_is_large_enough": 0.018,
+    "tests/util/test_quantization.py::test_semantic_search_rescores_integer_query_embeddings": 0.021,
+    "tests/util/test_quantization.py::test_semantic_search_scalar_rescoring_float16_calibration": 0.106,
+    "tests/util/test_quantization.py::test_semantic_search_scalar_rescoring_restores_calibration": 0.387,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_binary_matches_ubinary": 0.034,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_drops_padded_indices": 0.25,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_empty_corpus": 0.021,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_float_index_preserves_native_scores": 0.242,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_preserves_large_keys": 0.026,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_rescores_non_byte_aligned_embeddings": 0.017,
+    "tests/util/test_quantization.py::test_semantic_search_usearch_returns_top_k_when_corpus_is_large_enough": 0.056,
     "tests/util/test_quantization.py::test_semantic_search_usearch_signed_binary_rescoring_preserves_ranking": 0.009,
-    "tests/util/test_quantization.py::test_semantic_search_usearch_single_query_short_corpus": 0.038,
-    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": 0.023,
-    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": 0.008,
-    "tests/util/test_retrieval.py::test_community_detection_empty_input": 0.01,
-    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": 0.013,
-    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": 0.116,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": 0.006,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": 0.007,
-    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": 0.025,
-    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": 0.008,
-    "tests/util/test_retrieval.py::test_community_detection_numpy_input": 0.005,
-    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": 0.007,
-    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": 0.012,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": 0.303,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": 0.019,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": 0.015,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": 0.026,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": 0.116,
-    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": 1.621,
-    "tests/util/test_retrieval.py::test_semantic_search": 0.055,
-    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": 0.404,
-    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": 0.024,
-    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": 0.022,
-    "tests/util/test_retrieval.py::test_semantic_search_input_formats": 0.208
+    "tests/util/test_quantization.py::test_semantic_search_usearch_single_query_short_corpus": 0.07,
+    "tests/util/test_retrieval.py::test_community_detection_accepts_1d_embedding": 0.042,
+    "tests/util/test_retrieval.py::test_community_detection_all_points_in_one_community": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_empty_input": 0.018,
+    "tests/util/test_retrieval.py::test_community_detection_excludes_zero_float16_embedding": 0.015,
+    "tests/util/test_retrieval.py::test_community_detection_large_batch_size": 0.122,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_equals_input": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_filtering": 0.009,
+    "tests/util/test_retrieval.py::test_community_detection_min_community_size_larger_than_input": 0.036,
+    "tests/util/test_retrieval.py::test_community_detection_no_communities_high_threshold": 0.012,
+    "tests/util/test_retrieval.py::test_community_detection_numpy_input": 0.01,
+    "tests/util/test_retrieval.py::test_community_detection_overlapping_communities": 0.009,
+    "tests/util/test_retrieval.py::test_community_detection_two_clear_communities": 0.01,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_dot_product_excludes_self": 0.652,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_preserves_score_buffer": 0.009,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_capacity": 0.062,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_respects_max_pairs_with_symmetric_scores": 0.056,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_returns_top_max_pairs": 0.376,
+    "tests/util/test_retrieval.py::test_paraphrase_mining_embeddings_top_k_is_per_sentence": 3.584,
+    "tests/util/test_retrieval.py::test_semantic_search": 0.085,
+    "tests/util/test_retrieval.py::test_semantic_search_cos_sim_matches_generic_score_function": 0.918,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_corpus": 0.031,
+    "tests/util/test_retrieval.py::test_semantic_search_empty_queries": 0.027,
+    "tests/util/test_retrieval.py::test_semantic_search_input_formats": 0.267
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

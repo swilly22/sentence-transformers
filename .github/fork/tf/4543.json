@@ -1,5 +1,10 @@
 {
   "tests": {
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers __call__",
+      "covers maybe_warn_about_column_order"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -144,6 +149,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -160,9 +168,6 @@
       "skipped when recorded"
     ],
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
-      "skipped when recorded"
-    ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
@@ -370,58 +375,58 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
+    "timed_tests": 2295,
+    "all_s": 2613.548,
     "selected_timed": 46,
-    "selected_s": 66.015
+    "selected_s": 68.673
   },
   "durations": {
-    "tests/base/modules/test_router.py::test_router_with_trainer": 1.328,
-    "tests/base/test_data_collator.py::TestBasicCollation::test_empty_features": 0.005,
-    "tests/base/test_data_collator.py::TestBasicCollation::test_output_keys_are_prefixed": 0.006,
-    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_no_warning_for_correct_order": 0.006,
-    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_warns_on_wrong_order": 0.006,
-    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_warns_only_once_per_column_set": 0.006,
-    "tests/base/test_data_collator.py::TestIdColumnWarning::test_no_warning_without_id_like_columns": 0.006,
-    "tests/base/test_data_collator.py::TestIdColumnWarning::test_warns_on_id_like_columns": 0.006,
-    "tests/base/test_data_collator.py::TestLabelExtraction::test_label_column_extracted": 0.005,
-    "tests/base/test_data_collator.py::TestLabelExtraction::test_score_label_column": 0.005,
-    "tests/base/test_data_collator.py::TestLabelExtraction::test_tensor_formatted_dataset_labels": 0.058,
-    "tests/base/test_data_collator.py::TestMaxLength::test_dict_missing_task_entry_uncapped": 0.005,
-    "tests/base/test_data_collator.py::TestMaxLength::test_dict_resolves_by_task": 0.005,
-    "tests/base/test_data_collator.py::TestMaxLength::test_dict_without_task_leaves_uncapped": 0.005,
-    "tests/base/test_data_collator.py::TestMaxLength::test_scalar_applies_to_every_column": 0.005,
-    "tests/base/test_data_collator.py::TestMaxLength::test_unset_never_reaches_legacy_preprocess_fns": 0.005,
-    "tests/base/test_data_collator.py::TestTaskResolution::test_no_stamp_without_router_mapping": 0.005,
-    "tests/base/test_data_collator.py::TestTaskResolution::test_task_stamped_when_router_mapping_resolves": 0.005,
-    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": 2.667,
-    "tests/base/test_model_card.py::test_training_duration": 1.352,
-    "tests/base/test_trainer.py::test_ddp_allows_gist_guides": 3.881,
-    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": 0.634,
-    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": 3.165,
-    "tests/base/test_trainer.py::test_loss_model_alias_uses_wrapped_model": 1.932,
-    "tests/multi_vector_encoder/test_trainer.py::test_collator_assigns_task_by_position_regardless_of_name": 0.138,
-    "tests/multi_vector_encoder/test_trainer.py::test_collator_pads_to_batch_longest_not_model_max_length": 0.111,
-    "tests/multi_vector_encoder/test_trainer.py::test_collator_router_mapping_overrides_positional_default": 0.111,
-    "tests/multi_vector_encoder/test_trainer.py::test_collator_stamps_resolved_task_into_batch": 0.109,
-    "tests/multi_vector_encoder/test_trainer.py::test_collator_within_column_rectangular_across_ragged_columns": 0.256,
-    "tests/multi_vector_encoder/test_trainer.py::test_losses_with_wrapped_model": 0.298,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_cached_mnr": 0.698,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_distill_kl": 0.633,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_image_pairs": 1.121,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_margin_mse": 0.62,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_mnr": 12.869,
-    "tests/sentence_transformer/losses/test_softmax.py::test_trainer_accepts_probability_labels": 0.693,
-    "tests/sentence_transformer/test_trainer.py::test_data_collator": 3.087,
-    "tests/sentence_transformer/test_trainer.py::test_fit_scheduler_covers_every_objective_step": 1.506,
-    "tests/sentence_transformer/test_trainer.py::test_fit_with_float_evaluator_saves_best_model_and_calls_callback": 0.707,
-    "tests/sentence_transformer/test_trainer.py::test_trainer": 9.97,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_call_model_init_multi_loss": 1.06,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_checkpointing": 8.166,
-    "tests/sentence_transformer/test_trainer.py::test_training_updates_loss_weights": 1.348,
-    "tests/sparse_encoder/losses/test_sparse_mse.py::test_splade_sparse_mse_matches_teacher": 0.406,
-    "tests/sparse_encoder/test_trainer.py::test_trainer": 4.83,
-    "tests/sparse_encoder/test_trainer.py::test_trainer_logs_eval_loss_components_under_the_metric_key_prefix": 2.175
+    "tests/base/modules/test_router.py::test_router_with_trainer": 2.191,
+    "tests/base/test_data_collator.py::TestBasicCollation::test_empty_features": 0.007,
+    "tests/base/test_data_collator.py::TestBasicCollation::test_output_keys_are_prefixed": 0.008,
+    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_no_warning_for_correct_order": 0.008,
+    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_warns_on_wrong_order": 0.009,
+    "tests/base/test_data_collator.py::TestColumnOrderWarning::test_warns_only_once_per_column_set": 0.009,
+    "tests/base/test_data_collator.py::TestIdColumnWarning::test_no_warning_without_id_like_columns": 0.008,
+    "tests/base/test_data_collator.py::TestIdColumnWarning::test_warns_on_id_like_columns": 0.008,
+    "tests/base/test_data_collator.py::TestLabelExtraction::test_label_column_extracted": 0.007,
+    "tests/base/test_data_collator.py::TestLabelExtraction::test_score_label_column": 0.007,
+    "tests/base/test_data_collator.py::TestLabelExtraction::test_tensor_formatted_dataset_labels": 0.081,
+    "tests/base/test_data_collator.py::TestMaxLength::test_dict_missing_task_entry_uncapped": 0.007,
+    "tests/base/test_data_collator.py::TestMaxLength::test_dict_resolves_by_task": 0.006,
+    "tests/base/test_data_collator.py::TestMaxLength::test_dict_without_task_leaves_uncapped": 0.006,
+    "tests/base/test_data_collator.py::TestMaxLength::test_scalar_applies_to_every_column": 0.007,
+    "tests/base/test_data_collator.py::TestMaxLength::test_unset_never_reaches_legacy_preprocess_fns": 0.006,
+    "tests/base/test_data_collator.py::TestTaskResolution::test_no_stamp_without_router_mapping": 0.006,
+    "tests/base/test_data_collator.py::TestTaskResolution::test_task_stamped_when_router_mapping_resolves": 0.007,
+    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": 3.017,
+    "tests/base/test_model_card.py::test_training_duration": 1.635,
+    "tests/base/test_trainer.py::test_ddp_allows_gist_guides": 4.797,
+    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": 1.239,
+    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": 5.529,
+    "tests/base/test_trainer.py::test_loss_model_alias_uses_wrapped_model": 2.719,
+    "tests/multi_vector_encoder/test_trainer.py::test_collator_assigns_task_by_position_regardless_of_name": 0.248,
+    "tests/multi_vector_encoder/test_trainer.py::test_collator_pads_to_batch_longest_not_model_max_length": 0.155,
+    "tests/multi_vector_encoder/test_trainer.py::test_collator_router_mapping_overrides_positional_default": 0.215,
+    "tests/multi_vector_encoder/test_trainer.py::test_collator_stamps_resolved_task_into_batch": 0.155,
+    "tests/multi_vector_encoder/test_trainer.py::test_collator_within_column_rectangular_across_ragged_columns": 0.161,
+    "tests/multi_vector_encoder/test_trainer.py::test_losses_with_wrapped_model": 0.414,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_cached_mnr": 0.805,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_distill_kl": 0.665,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_image_pairs": 1.561,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_margin_mse": 0.735,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_mnr": 7.548,
+    "tests/sentence_transformer/losses/test_softmax.py::test_trainer_accepts_probability_labels": 0.706,
+    "tests/sentence_transformer/test_trainer.py::test_data_collator": 3.483,
+    "tests/sentence_transformer/test_trainer.py::test_fit_scheduler_covers_every_objective_step": 1.57,
+    "tests/sentence_transformer/test_trainer.py::test_fit_with_float_evaluator_saves_best_model_and_calls_callback": 0.758,
+    "tests/sentence_transformer/test_trainer.py::test_trainer": 11.05,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_call_model_init_multi_loss": 1.497,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_checkpointing": 5.395,
+    "tests/sentence_transformer/test_trainer.py::test_training_updates_loss_weights": 1.407,
+    "tests/sparse_encoder/losses/test_sparse_mse.py::test_splade_sparse_mse_matches_teacher": 0.514,
+    "tests/sparse_encoder/test_trainer.py::test_trainer": 4.933,
+    "tests/sparse_encoder/test_trainer.py::test_trainer_logs_eval_loss_components_under_the_metric_key_prefix": 3.374
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

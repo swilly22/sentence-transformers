@@ -121,6 +121,9 @@
       "tests/util/test_tensor.py:79 outside any function",
       "tests/util/test_tensor.py:79 outside any function"
     ],
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -265,6 +268,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -281,9 +287,6 @@
       "skipped when recorded"
     ],
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
-      "skipped when recorded"
-    ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
@@ -303,35 +306,35 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
+    "timed_tests": 2295,
+    "all_s": 2613.548,
     "selected_timed": 23,
-    "selected_s": 0.564
+    "selected_s": 0.889
   },
   "durations": {
-    "tests/util/test_similarity.py::test_manhattan_sim_sparse": 0.053,
-    "tests/util/test_similarity.py::test_similarity_mixed_sparse_dense": 0.139,
+    "tests/util/test_similarity.py::test_manhattan_sim_sparse": 0.083,
+    "tests/util/test_similarity.py::test_similarity_mixed_sparse_dense": 0.2,
     "tests/util/test_tensor.py::test_batch_to_device_moves_nested_inputs_in_place": 0.008,
-    "tests/util/test_tensor.py::test_convert_to_tensor_negative_stride_still_rejected": 0.007,
-    "tests/util/test_tensor.py::test_convert_to_tensor_read_only_array_does_not_warn": 0.004,
-    "tests/util/test_tensor.py::test_convert_to_tensor_stacks_a_list_of_arrays_without_reading_elementwise": 0.005,
-    "tests/util/test_tensor.py::test_convert_to_tensor_stacks_dense_tensors_preserving_gradients": 0.008,
-    "tests/util/test_tensor.py::test_convert_to_tensor_views_numpy_without_copying": 0.006,
-    "tests/util/test_tensor.py::test_move_tensors_to_device_preserves_nested_outputs": 0.011,
-    "tests/util/test_tensor.py::test_normalize_embeddings": 0.005,
-    "tests/util/test_tensor.py::test_normalize_embeddings_single_sparse_float16": 0.014,
-    "tests/util/test_tensor.py::test_normalize_embeddings_single_sparse_vector": 0.027,
-    "tests/util/test_tensor.py::test_normalize_embeddings_single_vector": 0.006,
-    "tests/util/test_tensor.py::test_normalize_sparse_embeddings_backward": 0.045,
-    "tests/util/test_tensor.py::test_normalize_sparse_embeddings_preserves_dtype": 0.06,
-    "tests/util/test_tensor.py::test_scoring_does_not_mutate_numpy_inputs": 0.028,
-    "tests/util/test_tensor.py::test_select_max_active_dims_exceeding_dim_keeps_all_values": 0.005,
-    "tests/util/test_tensor.py::test_select_max_active_dims_keeps_top_k_without_mutating_input": 0.014,
-    "tests/util/test_tensor.py::test_select_max_active_dims_none_returns_input_as_is": 0.006,
-    "tests/util/test_tensor.py::test_select_max_active_dims_rejects_non_positive": 0.01,
-    "tests/util/test_tensor.py::test_select_max_active_dims_supports_single_embedding": 0.006,
-    "tests/util/test_tensor.py::test_to_scipy_coo_preserves_sparse_values": 0.018,
-    "tests/util/test_tensor.py::test_truncate_embeddings": 0.079
+    "tests/util/test_tensor.py::test_convert_to_tensor_negative_stride_still_rejected": 0.01,
+    "tests/util/test_tensor.py::test_convert_to_tensor_read_only_array_does_not_warn": 0.009,
+    "tests/util/test_tensor.py::test_convert_to_tensor_stacks_a_list_of_arrays_without_reading_elementwise": 0.009,
+    "tests/util/test_tensor.py::test_convert_to_tensor_stacks_dense_tensors_preserving_gradients": 0.018,
+    "tests/util/test_tensor.py::test_convert_to_tensor_views_numpy_without_copying": 0.009,
+    "tests/util/test_tensor.py::test_move_tensors_to_device_preserves_nested_outputs": 0.019,
+    "tests/util/test_tensor.py::test_normalize_embeddings": 0.01,
+    "tests/util/test_tensor.py::test_normalize_embeddings_single_sparse_float16": 0.025,
+    "tests/util/test_tensor.py::test_normalize_embeddings_single_sparse_vector": 0.052,
+    "tests/util/test_tensor.py::test_normalize_embeddings_single_vector": 0.009,
+    "tests/util/test_tensor.py::test_normalize_sparse_embeddings_backward": 0.076,
+    "tests/util/test_tensor.py::test_normalize_sparse_embeddings_preserves_dtype": 0.087,
+    "tests/util/test_tensor.py::test_scoring_does_not_mutate_numpy_inputs": 0.088,
+    "tests/util/test_tensor.py::test_select_max_active_dims_exceeding_dim_keeps_all_values": 0.009,
+    "tests/util/test_tensor.py::test_select_max_active_dims_keeps_top_k_without_mutating_input": 0.022,
+    "tests/util/test_tensor.py::test_select_max_active_dims_none_returns_input_as_is": 0.01,
+    "tests/util/test_tensor.py::test_select_max_active_dims_rejects_non_positive": 0.023,
+    "tests/util/test_tensor.py::test_select_max_active_dims_supports_single_embedding": 0.009,
+    "tests/util/test_tensor.py::test_to_scipy_coo_preserves_sparse_values": 0.031,
+    "tests/util/test_tensor.py::test_truncate_embeddings": 0.073
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

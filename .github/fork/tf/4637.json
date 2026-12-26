@@ -1,5 +1,9 @@
 {
   "tests": {
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers compute_all_metrics"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -144,6 +148,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -162,14 +169,20 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
     "tests/sentence_transformer/modules/test_static_embedding.py::test_from_distillation": [
       "skipped when recorded"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
+      "covers compute_all_metrics"
+    ],
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": [
+      "covers compute_all_metrics"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
+      "covers compute_all_metrics"
     ],
     "tests/base/evaluation/test_misc.py::test_nano_stores_complete_aggregates": [
       "covers compute_all_metrics"
@@ -281,45 +294,48 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
-    "selected_timed": 33,
-    "selected_s": 26.847
+    "timed_tests": 2295,
+    "all_s": 2613.548,
+    "selected_timed": 36,
+    "selected_s": 387.754
   },
   "durations": {
-    "tests/base/evaluation/test_misc.py::test_csv_headers_follow_output_file": 8.386,
-    "tests/base/evaluation/test_misc.py::test_ir_accepts_main_scorer_in_explicit_mapping": 2.192,
-    "tests/base/evaluation/test_misc.py::test_nano_stores_complete_aggregates": 3.924,
-    "tests/base/evaluation/test_sequential.py::test_sequential_evaluator_accepts_distinct_nano_names": 0.272,
-    "tests/base/evaluation/test_sequential.py::test_sequential_evaluator_warns_on_overlapping_nano_metrics": 0.868,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_information_retrieval_evaluator": 0.362,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_chunk_elements_reaches_scoring": 0.37,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_defers_scoring_resolution_to_call_time": 0.203,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_scores_the_main_score_function": 0.218,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_token_pooling_matches_pipeline_pooling": 0.809,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_truncate_dim_matches_manual_truncation": 1.422,
-    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_warns_when_explicit_prompt_replaces_model_prompt": 0.307,
-    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nano_beir_evaluator_emits_lowercase_maxsim_key": 0.398,
-    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nano_retrieval_evaluator_pooling_and_chunk_options": 0.521,
-    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nanobeir_compatibility": 0.822,
-    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_sequential_nano_beir_retains_distinct_pooling_results": 0.817,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_evaluator_name_matches_score_function": 0.008,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_explicit_score_functions_survive_reuse": 0.138,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_main_score_function_is_evaluated": 0.127,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_metrics": 0.007,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_metrics_are_independent_of_corpus_chunk_size": 0.214,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_ranking_follows_score_then_corpus_id": 0.034,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_repeated_cutoffs_preserve_scores_and_headers": 0.006,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_reused_evaluator_follows_the_model_similarity": 0.16,
-    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_simple": 0.131,
-    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluator_custom_aggregation": 0.264,
-    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluator_discovers_and_aggregates_tasks": 0.79,
-    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluators_write_separate_csv_files": 0.479,
-    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_main_score_function": 0.929,
-    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_repeated_cutoffs": 0.266,
-    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_aggregate_key_with_underscore": 0.534,
-    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_main_score_function_as_string": 0.467,
-    "tests/sparse_encoder/evaluation/test_nano_retrieval_evaluator.py::test_nanobeir_compatibility": 0.402
+    "tests/base/evaluation/test_misc.py::test_csv_headers_follow_output_file": 16.198,
+    "tests/base/evaluation/test_misc.py::test_ir_accepts_main_scorer_in_explicit_mapping": 3.817,
+    "tests/base/evaluation/test_misc.py::test_nano_stores_complete_aggregates": 6.822,
+    "tests/base/evaluation/test_sequential.py::test_sequential_evaluator_accepts_distinct_nano_names": 0.579,
+    "tests/base/evaluation/test_sequential.py::test_sequential_evaluator_warns_on_overlapping_nano_metrics": 0.813,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_sharded_evaluator_participates_on_all_ranks": 106.785,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_information_retrieval_evaluator": 0.469,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_chunk_elements_reaches_scoring": 0.363,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_defers_scoring_resolution_to_call_time": 0.477,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_scores_the_main_score_function": 0.382,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_token_pooling_matches_pipeline_pooling": 0.533,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_truncate_dim_matches_manual_truncation": 0.58,
+    "tests/multi_vector_encoder/evaluation/test_information_retrieval.py::test_ir_evaluator_warns_when_explicit_prompt_replaces_model_prompt": 0.624,
+    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nano_beir_evaluator_emits_lowercase_maxsim_key": 0.36,
+    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nano_retrieval_evaluator_pooling_and_chunk_options": 1.054,
+    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_nanobeir_compatibility": 0.542,
+    "tests/multi_vector_encoder/evaluation/test_nano_beir.py::test_sequential_nano_beir_retains_distinct_pooling_results": 1.572,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_evaluator_name_matches_score_function": 0.009,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_explicit_score_functions_survive_reuse": 0.309,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_main_score_function_is_evaluated": 0.187,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_metrics": 0.009,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_metrics_are_independent_of_corpus_chunk_size": 0.253,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_ranking_follows_score_then_corpus_id": 0.047,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_repeated_cutoffs_preserve_scores_and_headers": 0.008,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_reused_evaluator_follows_the_model_similarity": 0.196,
+    "tests/sentence_transformer/evaluation/test_information_retrieval_evaluator.py::test_simple": 0.159,
+    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluator_custom_aggregation": 0.948,
+    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluator_discovers_and_aggregates_tasks": 0.895,
+    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_evaluators_write_separate_csv_files": 0.571,
+    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_main_score_function": 1.797,
+    "tests/sentence_transformer/evaluation/test_nano_retrieval_evaluator.py::test_nano_retrieval_repeated_cutoffs": 0.754,
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_aggregate_key_with_underscore": 1.61,
+    "tests/sentence_transformer/evaluation/test_nanobeir_evaluator.py::test_nanobeir_evaluator_main_score_function_as_string": 1.103,
+    "tests/sparse_encoder/evaluation/test_nano_retrieval_evaluator.py::test_nanobeir_compatibility": 0.535
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",

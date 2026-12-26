@@ -1,5 +1,9 @@
 {
   "tests": {
+    "tests/sentence_transformer/test_trainer.py::test_batch_triplet_loss_synchronizes_model": [
+      "failed last run",
+      "covers log"
+    ],
     "tests/test_kernels.py::test_ward_default_provider_is_opt_in": [
       "skipped when recorded"
     ],
@@ -144,6 +148,9 @@
     "tests/util/test_similarity.py::test_maxsim_device_bounds_residency_by_element_budget": [
       "skipped when recorded"
     ],
+    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
+      "skipped when recorded"
+    ],
     "tests/base/samplers/test_no_duplicates_batch_sampler.py::test_no_duplicates_batch_sampler_deduplicates_audio": [
       "skipped when recorded"
     ],
@@ -162,9 +169,6 @@
     "tests/sentence_transformer/losses/test_cmnrl.py::test_rand_context_mps": [
       "skipped when recorded"
     ],
-    "tests/base/modules/test_transformer.py::TestCanFlattenInputs::test_true_with_flash_attention": [
-      "skipped when recorded"
-    ],
     "tests/sentence_transformer/modules/test_pooling.py::test_pooling_flattened_live_flash_attention": [
       "skipped when recorded"
     ],
@@ -178,6 +182,9 @@
       "covers log"
     ],
     "tests/base/test_trainer.py::test_model_init_recreates_loss": [
+      "covers log"
+    ],
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": [
       "covers log"
     ],
     "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": [
@@ -205,6 +212,9 @@
       "covers log"
     ],
     "tests/cross_encoder/test_trainer.py::test_fit_with_loss_fct": [
+      "covers log"
+    ],
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": [
       "covers log"
     ],
     "tests/multi_vector_encoder/test_trainer.py::test_train_with_mnr": [
@@ -269,40 +279,42 @@
   "uncovered": [],
   "known_tests": 2393,
   "time": {
-    "timed_tests": 2296,
-    "all_s": 2116.879,
-    "selected_timed": 28,
-    "selected_s": 100.828
+    "timed_tests": 2295,
+    "all_s": 2613.548,
+    "selected_timed": 30,
+    "selected_s": 344.297
   },
   "durations": {
-    "tests/base/modules/test_router.py::test_router_with_trainer": 1.328,
-    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": 2.667,
-    "tests/base/test_model_card.py::test_training_duration": 1.352,
-    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": 0.634,
-    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": 3.165,
-    "tests/cross_encoder/test_trainer.py::test_fit_saves_best_model_and_calls_callback_after_each_epoch": 3.595,
-    "tests/cross_encoder/test_trainer.py::test_fit_with_loss_fct": 2.049,
-    "tests/cross_encoder/test_trainer.py::test_trainer": 12.63,
-    "tests/cross_encoder/test_trainer.py::test_trainer_prompt_task_columns": 6.016,
-    "tests/cross_encoder/test_trainer.py::test_trainer_prompts": 15.868,
-    "tests/cross_encoder/test_trainer.py::test_trainer_tensor_formatted_labels": 1.343,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_cached_mnr": 0.698,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_distill_kl": 0.633,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_image_pairs": 1.121,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_margin_mse": 0.62,
-    "tests/multi_vector_encoder/test_trainer.py::test_train_with_mnr": 12.869,
-    "tests/sentence_transformer/losses/test_softmax.py::test_trainer_accepts_probability_labels": 0.693,
-    "tests/sentence_transformer/test_trainer.py::test_data_collator": 3.087,
-    "tests/sentence_transformer/test_trainer.py::test_fit_scheduler_covers_every_objective_step": 1.506,
-    "tests/sentence_transformer/test_trainer.py::test_fit_with_float_evaluator_saves_best_model_and_calls_callback": 0.707,
-    "tests/sentence_transformer/test_trainer.py::test_trainer": 9.97,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_call_model_init_multi_loss": 1.06,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_checkpointing": 8.166,
-    "tests/sentence_transformer/test_trainer.py::test_trainer_evaluate_caches_eval_dataloaders_per_dataset": 0.292,
-    "tests/sentence_transformer/test_trainer.py::test_training_updates_loss_weights": 1.348,
-    "tests/sparse_encoder/losses/test_sparse_mse.py::test_splade_sparse_mse_matches_teacher": 0.406,
-    "tests/sparse_encoder/test_trainer.py::test_trainer": 4.83,
-    "tests/sparse_encoder/test_trainer.py::test_trainer_logs_eval_loss_components_under_the_metric_key_prefix": 2.175
+    "tests/base/modules/test_router.py::test_router_with_trainer": 2.191,
+    "tests/base/test_model_card.py::test_load_best_model_at_end_card_metrics": 3.017,
+    "tests/base/test_model_card.py::test_training_duration": 1.635,
+    "tests/base/test_trainer.py::test_embedding_distillation_with_tensor_formatted_labels": 1.239,
+    "tests/base/test_trainer.py::test_evaluator_runs_once_and_broadcasts_under_ddp": 55.028,
+    "tests/base/test_trainer.py::test_loss_gradients_match_manual_training": 5.529,
+    "tests/cross_encoder/test_trainer.py::test_cross_encoder_ddp_synchronizes_weights": 181.366,
+    "tests/cross_encoder/test_trainer.py::test_fit_saves_best_model_and_calls_callback_after_each_epoch": 3.807,
+    "tests/cross_encoder/test_trainer.py::test_fit_with_loss_fct": 2.062,
+    "tests/cross_encoder/test_trainer.py::test_trainer": 15.966,
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompt_task_columns": 5.604,
+    "tests/cross_encoder/test_trainer.py::test_trainer_prompts": 18.813,
+    "tests/cross_encoder/test_trainer.py::test_trainer_tensor_formatted_labels": 1.683,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_cached_mnr": 0.805,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_distill_kl": 0.665,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_image_pairs": 1.561,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_margin_mse": 0.735,
+    "tests/multi_vector_encoder/test_trainer.py::test_train_with_mnr": 7.548,
+    "tests/sentence_transformer/losses/test_softmax.py::test_trainer_accepts_probability_labels": 0.706,
+    "tests/sentence_transformer/test_trainer.py::test_data_collator": 3.483,
+    "tests/sentence_transformer/test_trainer.py::test_fit_scheduler_covers_every_objective_step": 1.57,
+    "tests/sentence_transformer/test_trainer.py::test_fit_with_float_evaluator_saves_best_model_and_calls_callback": 0.758,
+    "tests/sentence_transformer/test_trainer.py::test_trainer": 11.05,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_call_model_init_multi_loss": 1.497,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_checkpointing": 5.395,
+    "tests/sentence_transformer/test_trainer.py::test_trainer_evaluate_caches_eval_dataloaders_per_dataset": 0.356,
+    "tests/sentence_transformer/test_trainer.py::test_training_updates_loss_weights": 1.407,
+    "tests/sparse_encoder/losses/test_sparse_mse.py::test_splade_sparse_mse_matches_teacher": 0.514,
+    "tests/sparse_encoder/test_trainer.py::test_trainer": 4.933,
+    "tests/sparse_encoder/test_trainer.py::test_trainer_logs_eval_loss_components_under_the_metric_key_prefix": 3.374
   },
   "run_all_reason": null,
   "diffed_from": "4144e499e9225d5b81a8c9033ce7301bba554f95",
