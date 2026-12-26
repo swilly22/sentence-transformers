@@ -73,3 +73,11 @@ jobs:
           auryn-version: 1.9.8
           runners: pytest
           graph: st-198  # FORK ONLY: fresh graph for 1.9.8
+
+      - name: FORK ONLY keep the graph as an artifact (the cache can evict it)
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: auryn-graph
+          path: ${{ runner.temp }}/auryn-graph
+          retention-days: 5
